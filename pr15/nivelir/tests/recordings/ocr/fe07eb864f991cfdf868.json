@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-03T09:45:20+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_version": "ocr-v1-8f86657c",
+  "case": null,
+  "request": {
+    "messages": 2,
+    "image": true,
+    "chars": 100801
+  },
+  "text": "Станція | Задня | Передня | Відстань\n1 | 1,247 | 0,982 | 40\n2 | 1,503 | 1,118 | 42\n3 | 0,876 | 1,654 | 38\nРп3 H=201,110 | Рп4 H=200,980",
+  "usage": {
+    "prompt_tokens": 1316,
+    "completion_tokens": 99
+  },
+  "finish_reason": "stop"
+}

@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-03T09:45:08+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_version": "ocr-v1-8f86657c",
+  "case": null,
+  "request": {
+    "messages": 2,
+    "image": true,
+    "chars": 243105
+  },
+  "text": "Нівелювання 14.10 хід Рп12 – Рп15\nРп12 H = 152,340\nст. | зад. т. – пер. т. | задня | передня | відст.\n1 | Рп12 – ПК1 | 1532 | 0841 | 62\n2 | ПК1 – ПК2 | 1910 | 1205 | 70\n3 | ПК2 – ПК3 | 0874 | 1603 | 55\n4 | ПК3 – Рп15 | 2140 | 1235 | 68\nРп15 H = 153,905",
+  "usage": {
+    "prompt_tokens": 1330,
+    "completion_tokens": 174
+  },
+  "finish_reason": "stop"
+}

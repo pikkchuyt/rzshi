@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-03T09:45:27+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_version": "ocr-v1-8f86657c",
+  "case": null,
+  "request": {
+    "messages": 2,
+    "image": true,
+    "chars": 148561
+  },
+  "text": "Виконавець: [ім'я], гр. ГБ-21\nРп1 H=152,000 хід замкнений\n1 | 2015 | 1110 | 50\n2 | 1840 | 0975 | 45\n3 | 0950 | 2718 | 60",
+  "usage": {
+    "prompt_tokens": 1316,
+    "completion_tokens": 88
+  },
+  "finish_reason": "stop"
+}

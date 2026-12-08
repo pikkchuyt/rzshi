@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-03T09:50:45+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_version": "parse-v1-5d6cf106",
+  "case": null,
+  "request": {
+    "messages": 2,
+    "image": false,
+    "chars": 2034
+  },
+  "text": "{\n  \"start\": {\n    \"name\": \"Рп50\",\n    \"height_m\": 10.0\n  },\n  \"end\": {\n    \"name\": \"Рп51\",\n    \"height_m\": 10.35\n  },\n  \"closed_loop\": false,\n  \"stations\": [\n    {\n      \"n\": 1,\n      \"back_point\": \"Рп50\",\n      \"fore_point\": \"ПК1\",\n      \"back_mm\": 1500,\n      \"fore_mm\": 1300,\n      \"distance_m\": 40.0\n    },\n    {\n      \"n\": 2,\n      \"back_point\": \"ПК1\",\n      \"fore_point\": \"ПК2\",\n      \"back_mm\": 1400,\n      \"fore_mm\": 1250,\n      \"distance_m\": 40.0\n    }\n  ],\n  \"missing\": [],\n  \"unclear_stations\": []\n}",
+  "usage": {
+    "prompt_tokens": 758,
+    "completion_tokens": 251
+  },
+  "finish_reason": "stop"
+}
