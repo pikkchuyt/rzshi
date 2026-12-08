@@ -1,0 +1,333 @@
+[
+ {
+  "scenario": "1. провайдер 503 один раз → повтор",
+  "expect": [
+   "done",
+   "mock"
+  ],
+  "app_action": "хід done; провайдер mock, запасна сходинка False, спроб 2",
+  "user_sees": "результат",
+  "got": [
+   "done",
+   "mock"
+  ],
+  "log": {
+   "llm.attempt": 2,
+   "llm.request": 1,
+   "parse.valid": 1,
+   "scenario.done": 1,
+   "run.done": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "2. провайдер 503 завжди → розбір правилами",
+  "expect": [
+   "done",
+   "rules"
+  ],
+  "app_action": "хід done; провайдер rules, запасна сходинка True, спроб 0",
+  "user_sees": "розібрано правилами без моделі — перевірте таблицю уважніше",
+  "got": [
+   "done",
+   "rules"
+  ],
+  "log": {
+   "llm.attempt": 3,
+   "llm.request": 1,
+   "parse.rules_fallback": 1,
+   "scenario.done": 1,
+   "run.done": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "3. провайдер 503 завжди, без запасної сходинки",
+  "expect": [
+   "failed",
+   "unavailable"
+  ],
+  "app_action": "хід failed; провайдер None, запасна сходинка None, спроб None",
+  "user_sees": "Модель тимчасово недоступна (підставний збій).",
+  "got": [
+   "failed",
+   "unavailable"
+  ],
+  "log": {
+   "llm.attempt": 3,
+   "llm.request": 1,
+   "run.failed": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "4. модель «зависла» → таймаут бездіяльності → правила",
+  "expect": [
+   "done",
+   "rules"
+  ],
+  "app_action": "хід done; провайдер rules, запасна сходинка True, спроб 0",
+  "user_sees": "розібрано правилами без моделі — перевірте таблицю уважніше",
+  "got": [
+   "done",
+   "rules"
+  ],
+  "log": {
+   "llm.attempt": 2,
+   "llm.request": 1,
+   "parse.rules_fallback": 1,
+   "scenario.done": 1,
+   "run.done": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "5. 429 провайдера з Retry-After → повтор",
+  "expect": [
+   "done",
+   "mock"
+  ],
+  "app_action": "хід done; провайдер mock, запасна сходинка False, спроб 2",
+  "user_sees": "результат",
+  "got": [
+   "done",
+   "mock"
+  ],
+  "log": {
+   "llm.attempt": 2,
+   "llm.request": 1,
+   "parse.valid": 1,
+   "scenario.done": 1,
+   "run.done": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "6. ключ не прийнято (401)",
+  "expect": [
+   "failed",
+   "auth"
+  ],
+  "app_action": "хід failed; провайдер None, запасна сходинка None, спроб None",
+  "user_sees": "Ключ доступу до моделі не прийнято (підставний збій).",
+  "got": [
+   "failed",
+   "auth"
+  ],
+  "log": {
+   "llm.attempt": 1,
+   "llm.request": 1,
+   "run.failed": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "7. обірваний JSON двічі → invalid_output",
+  "expect": [
+   "failed",
+   "invalid_output"
+  ],
+  "app_action": "хід failed; провайдер None, запасна сходинка None, спроб None",
+  "user_sees": "Не вдалося надійно розібрати журнал: відповідь моделі не пройшла перевірку. Спробуйте ще раз або перепишіть журнал чіткіше.",
+  "got": [
+   "failed",
+   "invalid_output"
+  ],
+  "log": {
+   "llm.attempt": 2,
+   "llm.request": 2,
+   "parse.invalid": 2,
+   "run.failed": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "8. JSON не за схемою → invalid_output",
+  "expect": [
+   "failed",
+   "invalid_output"
+  ],
+  "app_action": "хід failed; провайдер None, запасна сходинка None, спроб None",
+  "user_sees": "Не вдалося надійно розібрати журнал: відповідь моделі не пройшла перевірку. Спробуйте ще раз або перепишіть журнал чіткіше.",
+  "got": [
+   "failed",
+   "invalid_output"
+  ],
+  "log": {
+   "llm.attempt": 2,
+   "llm.request": 2,
+   "parse.invalid": 2,
+   "run.failed": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "9. обрив потоку посередині → повтор",
+  "expect": [
+   "done",
+   "mock"
+  ],
+  "app_action": "хід done; провайдер mock, запасна сходинка False, спроб 2",
+  "user_sees": "результат",
+  "got": [
+   "done",
+   "mock"
+  ],
+  "log": {
+   "llm.attempt": 2,
+   "llm.request": 1,
+   "parse.valid": 1,
+   "scenario.done": 1,
+   "run.done": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "10. запобіжник розімкнено → одразу правила",
+  "expect": [
+   "done",
+   "rules"
+  ],
+  "app_action": "хід done; провайдер rules, запасна сходинка True, спроб 0",
+  "user_sees": "розібрано правилами без моделі — перевірте таблицю уважніше",
+  "got": [
+   "done",
+   "rules"
+  ],
+  "log": {
+   "llm.request": 1,
+   "parse.rules_fallback": 1,
+   "scenario.done": 1,
+   "run.done": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "11. денний бюджет вичерпано",
+  "expect": [
+   "http429",
+   "budget"
+  ],
+  "app_action": "HTTP 429, Retry-After=6180",
+  "user_sees": "Денний ліміт витрат на модель вичерпано. Ліміт відновиться 2026-12-03 00:00 UTC.",
+  "got": [
+   "http429",
+   "budget"
+  ],
+  "log": {},
+  "ok": true
+ },
+ {
+  "scenario": "12. ліміт користувача",
+  "expect": [
+   "http429",
+   "rate_limit"
+  ],
+  "app_action": "HTTP 429, Retry-After=60",
+  "user_sees": "Забагато ходів за хвилину. Спробуйте через 60 с.",
+  "got": [
+   "http429",
+   "rate_limit"
+  ],
+  "log": {
+   "llm.attempt": 1,
+   "llm.request": 1,
+   "parse.valid": 1,
+   "scenario.done": 1,
+   "run.done": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "13. читання фото недоступне → ocr_failed (текст працює)",
+  "expect": [
+   "failed",
+   "ocr_failed"
+  ],
+  "app_action": "хід failed; провайдер None, запасна сходинка None, спроб None",
+  "user_sees": "Фото не вдалося прочитати: сервіс читання зараз недоступний. Наберіть текст журналу вручну або спробуйте пізніше.",
+  "got": [
+   "failed",
+   "ocr_failed"
+  ],
+  "log": {
+   "llm.attempt": 3,
+   "llm.request": 1,
+   "run.failed": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "14. вимикач AI → лише правила, фото відхилено",
+  "expect": [
+   "done",
+   "rules"
+  ],
+  "app_action": "хід done; провайдер rules, запасна сходинка True, спроб 0",
+  "user_sees": "розібрано правилами без моделі — перевірте таблицю уважніше",
+  "got": [
+   "done",
+   "rules"
+  ],
+  "log": {
+   "parse.rules_fallback": 1,
+   "scenario.done": 1,
+   "run.done": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "15. сховище недоступне → health degraded",
+  "expect": [
+   "health",
+   "degraded"
+  ],
+  "app_action": "health.status=degraded, storage=error",
+  "user_sees": "—",
+  "got": [
+   "health",
+   "degraded"
+  ],
+  "log": {},
+  "ok": true
+ },
+ {
+  "scenario": "16. перезапуск посеред обробки → хід не висить",
+  "expect": [
+   "failed",
+   "unavailable"
+  ],
+  "app_action": "хід failed; провайдер None, запасна сходинка None, спроб None",
+  "user_sees": "Обробку перервано перезапуском сервера. Повторіть, будь ласка.",
+  "got": [
+   "failed",
+   "unavailable"
+  ],
+  "log": {
+   "llm.attempt": 1,
+   "llm.request": 1,
+   "run.cancelled": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "17. дедлайн запиту вичерпано (фото + розбір)",
+  "expect": [
+   "failed",
+   "timeout"
+  ],
+  "app_action": "хід failed; провайдер None, запасна сходинка None, спроб None",
+  "user_sees": "Модель не відповіла вчасно.",
+  "got": [
+   "failed",
+   "timeout"
+  ],
+  "log": {
+   "llm.attempt": 2,
+   "llm.request": 2,
+   "ocr.done": 1,
+   "run.failed": 1
+  },
+  "ok": true
+ }
+]

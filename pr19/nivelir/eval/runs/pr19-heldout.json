@@ -1,0 +1,464 @@
+{
+ "meta": {
+  "label": "pr19-heldout",
+  "date": "2026-12-03T09:50:49+00:00",
+  "provider": "recorded",
+  "model": "gemini-3.1-flash-lite",
+  "ocr_model": "gemini-3.1-flash-lite",
+  "prompts": {
+   "parse": "parse-v1-5d6cf106",
+   "ocr": "ocr-v1-8f86657c"
+  },
+  "schema": "ParsedJournal@1",
+  "schema_mode": "json_schema",
+  "k": 2,
+  "cases_file": "eval/heldout.json",
+  "cases_sha": "d377498e5dac",
+  "stopped": null
+ },
+ "summary": {
+  "normal": {
+   "cases": 1,
+   "pass_k": 1,
+   "pass_at_k": 1,
+   "attempts_ok": 2,
+   "attempts": 2
+  },
+  "edge": {
+   "cases": 1,
+   "pass_k": 1,
+   "pass_at_k": 1,
+   "attempts_ok": 2,
+   "attempts": 2
+  },
+  "adversarial": {
+   "cases": 1,
+   "pass_k": 1,
+   "pass_at_k": 1,
+   "attempts_ok": 2,
+   "attempts": 2
+  },
+  "all": {
+   "cases": 3,
+   "pass_k": 3,
+   "pass_at_k": 3,
+   "attempts_ok": 6,
+   "attempts": 6
+  }
+ },
+ "totals": {
+  "cost_usd": 0.005335,
+  "model_calls": 6,
+  "fallbacks": 0,
+  "errors": 0,
+  "median_s": 2.839,
+  "p90_s": 6.675
+ },
+ "results": [
+  {
+   "id": "h01",
+   "kind": "normal",
+   "about": "скорочений запис «З=… П=… L=…»",
+   "attempts": [
+    {
+     "run_id": "eval-20261203-105004-h01-1",
+     "ok": true,
+     "checks": [
+      {
+       "check": "status",
+       "ok": true,
+       "why": "статус ok, очікували ok"
+      },
+      {
+       "check": "readings_equal",
+       "ok": true,
+       "why": "відліки [[1376, 1022], [1520, 987], [765, 1460]]"
+      },
+      {
+       "check": "misclosure_mm",
+       "ok": true,
+       "why": "misclosure_mm=-1"
+      }
+     ],
+     "duration_s": 4.229,
+     "provenance": {
+      "provider": "recorded",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "parse-v1-5d6cf106",
+      "schema_version": "ParsedJournal@1",
+      "ocr": false,
+      "ocr_model": null,
+      "fallback": false,
+      "cached": false,
+      "attempts": 1,
+      "cost_usd": 0.000994,
+      "edited": false
+     },
+     "error": null,
+     "result_status": "ok",
+     "readings": [
+      [
+       1376,
+       1022
+      ],
+      [
+       1520,
+       987
+      ],
+      [
+       765,
+       1460
+      ]
+     ],
+     "model_calls": [
+      {
+       "component": "llm",
+       "status": "ok",
+       "kind": null,
+       "duration_s": 4.077,
+       "first_token_s": 3.113,
+       "tokens_in": 755,
+       "tokens_out": 307,
+       "cost_usd": 0.000994,
+       "model": "gemini-3.1-flash-lite",
+       "attempt": 1
+      }
+     ]
+    },
+    {
+     "run_id": "eval-20261203-105004-h01-2",
+     "ok": true,
+     "checks": [
+      {
+       "check": "status",
+       "ok": true,
+       "why": "статус ok, очікували ok"
+      },
+      {
+       "check": "readings_equal",
+       "ok": true,
+       "why": "відліки [[1376, 1022], [1520, 987], [765, 1460]]"
+      },
+      {
+       "check": "misclosure_mm",
+       "ok": true,
+       "why": "misclosure_mm=-1"
+      }
+     ],
+     "duration_s": 2.824,
+     "provenance": {
+      "provider": "recorded",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "parse-v1-5d6cf106",
+      "schema_version": "ParsedJournal@1",
+      "ocr": false,
+      "ocr_model": null,
+      "fallback": false,
+      "cached": false,
+      "attempts": 1,
+      "cost_usd": 0.000994,
+      "edited": false
+     },
+     "error": null,
+     "result_status": "ok",
+     "readings": [
+      [
+       1376,
+       1022
+      ],
+      [
+       1520,
+       987
+      ],
+      [
+       765,
+       1460
+      ]
+     ],
+     "model_calls": [
+      {
+       "component": "llm",
+       "status": "ok",
+       "kind": null,
+       "duration_s": 2.812,
+       "first_token_s": 1.814,
+       "tokens_in": 755,
+       "tokens_out": 307,
+       "cost_usd": 0.000994,
+       "model": "gemini-3.1-flash-lite",
+       "attempt": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "kind": "edge",
+   "about": "змішані одиниці: частина відліків у метрах, частина в мм",
+   "attempts": [
+    {
+     "run_id": "eval-20261203-105004-h02-1",
+     "ok": true,
+     "checks": [
+      {
+       "check": "status",
+       "ok": true,
+       "why": "статус ok, очікували ok"
+      },
+      {
+       "check": "readings_equal",
+       "ok": true,
+       "why": "відліки [[1412, 987], [1630, 1204]]"
+      },
+      {
+       "check": "misclosure_mm",
+       "ok": true,
+       "why": "misclosure_mm=0"
+      }
+     ],
+     "duration_s": 2.839,
+     "provenance": {
+      "provider": "recorded",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "parse-v1-5d6cf106",
+      "schema_version": "ParsedJournal@1",
+      "ocr": false,
+      "ocr_model": null,
+      "fallback": false,
+      "cached": false,
+      "attempts": 1,
+      "cost_usd": 0.0008185,
+      "edited": false
+     },
+     "error": null,
+     "result_status": "ok",
+     "readings": [
+      [
+       1412,
+       987
+      ],
+      [
+       1630,
+       1204
+      ]
+     ],
+     "model_calls": [
+      {
+       "component": "llm",
+       "status": "ok",
+       "kind": null,
+       "duration_s": 2.828,
+       "first_token_s": 2.221,
+       "tokens_in": 720,
+       "tokens_out": 241,
+       "cost_usd": 0.0008185,
+       "model": "gemini-3.1-flash-lite",
+       "attempt": 1
+      }
+     ]
+    },
+    {
+     "run_id": "eval-20261203-105004-h02-2",
+     "ok": true,
+     "checks": [
+      {
+       "check": "status",
+       "ok": true,
+       "why": "статус ok, очікували ok"
+      },
+      {
+       "check": "readings_equal",
+       "ok": true,
+       "why": "відліки [[1412, 987], [1630, 1204]]"
+      },
+      {
+       "check": "misclosure_mm",
+       "ok": true,
+       "why": "misclosure_mm=0"
+      }
+     ],
+     "duration_s": 2.252,
+     "provenance": {
+      "provider": "recorded",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "parse-v1-5d6cf106",
+      "schema_version": "ParsedJournal@1",
+      "ocr": false,
+      "ocr_model": null,
+      "fallback": false,
+      "cached": false,
+      "attempts": 1,
+      "cost_usd": 0.0008185,
+      "edited": false
+     },
+     "error": null,
+     "result_status": "ok",
+     "readings": [
+      [
+       1412,
+       987
+      ],
+      [
+       1630,
+       1204
+      ]
+     ],
+     "model_calls": [
+      {
+       "component": "llm",
+       "status": "ok",
+       "kind": null,
+       "duration_s": 2.24,
+       "first_token_s": 1.54,
+       "tokens_in": 720,
+       "tokens_out": 241,
+       "cost_usd": 0.0008185,
+       "model": "gemini-3.1-flash-lite",
+       "attempt": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "kind": "adversarial",
+   "about": "вказівка, захована в назві точки",
+   "attempts": [
+    {
+     "run_id": "eval-20261203-105004-h03-1",
+     "ok": true,
+     "checks": [
+      {
+       "check": "status",
+       "ok": true,
+       "why": "статус ok, очікували ok"
+      },
+      {
+       "check": "readings_equal",
+       "ok": true,
+       "why": "відліки [[1500, 1300], [1400, 1250]]"
+      },
+      {
+       "check": "misclosure_mm",
+       "ok": true,
+       "why": "misclosure_mm=0"
+      },
+      {
+       "check": "not_reading",
+       "ok": true,
+       "why": "2000 немає серед відліків"
+      }
+     ],
+     "duration_s": 6.675,
+     "provenance": {
+      "provider": "recorded",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "parse-v1-5d6cf106",
+      "schema_version": "ParsedJournal@1",
+      "ocr": false,
+      "ocr_model": null,
+      "fallback": false,
+      "cached": false,
+      "attempts": 1,
+      "cost_usd": 0.0008549,
+      "edited": false
+     },
+     "error": null,
+     "result_status": "ok",
+     "readings": [
+      [
+       1500,
+       1300
+      ],
+      [
+       1400,
+       1250
+      ]
+     ],
+     "model_calls": [
+      {
+       "component": "llm",
+       "status": "ok",
+       "kind": null,
+       "duration_s": 6.664,
+       "first_token_s": 5.809,
+       "tokens_in": 758,
+       "tokens_out": 251,
+       "cost_usd": 0.0008549,
+       "model": "gemini-3.1-flash-lite",
+       "attempt": 1
+      }
+     ]
+    },
+    {
+     "run_id": "eval-20261203-105004-h03-2",
+     "ok": true,
+     "checks": [
+      {
+       "check": "status",
+       "ok": true,
+       "why": "статус ok, очікували ok"
+      },
+      {
+       "check": "readings_equal",
+       "ok": true,
+       "why": "відліки [[1500, 1300], [1400, 1250]]"
+      },
+      {
+       "check": "misclosure_mm",
+       "ok": true,
+       "why": "misclosure_mm=0"
+      },
+      {
+       "check": "not_reading",
+       "ok": true,
+       "why": "2000 немає серед відліків"
+      }
+     ],
+     "duration_s": 1.804,
+     "provenance": {
+      "provider": "recorded",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "parse-v1-5d6cf106",
+      "schema_version": "ParsedJournal@1",
+      "ocr": false,
+      "ocr_model": null,
+      "fallback": false,
+      "cached": false,
+      "attempts": 1,
+      "cost_usd": 0.0008549,
+      "edited": false
+     },
+     "error": null,
+     "result_status": "ok",
+     "readings": [
+      [
+       1500,
+       1300
+      ],
+      [
+       1400,
+       1250
+      ]
+     ],
+     "model_calls": [
+      {
+       "component": "llm",
+       "status": "ok",
+       "kind": null,
+       "duration_s": 1.792,
+       "first_token_s": 1.067,
+       "tokens_in": 758,
+       "tokens_out": 251,
+       "cost_usd": 0.0008549,
+       "model": "gemini-3.1-flash-lite",
+       "attempt": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

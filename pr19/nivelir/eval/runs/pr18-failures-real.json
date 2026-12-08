@@ -1,0 +1,99 @@
+[
+ {
+  "scenario": "R1. неправильний ключ",
+  "expect": [
+   "failed",
+   "auth"
+  ],
+  "app_action": "хід failed; провайдер None, запасна сходинка None, спроб None",
+  "user_sees": "Немає доступу до моделі: перевірте ключ у налаштуваннях застосунку.",
+  "got": [
+   "failed",
+   "auth"
+  ],
+  "log": {
+   "llm.attempt": 1,
+   "llm.request": 1,
+   "run.failed": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "R2. провайдер недосяжний → правила",
+  "expect": [
+   "done",
+   "rules"
+  ],
+  "app_action": "хід done; провайдер rules, запасна сходинка True, спроб 0",
+  "user_sees": "розібрано правилами без моделі — перевірте таблицю уважніше",
+  "got": [
+   "done",
+   "rules"
+  ],
+  "log": {
+   "llm.attempt": 3,
+   "llm.request": 1,
+   "parse.rules_fallback": 1,
+   "scenario.done": 1,
+   "run.done": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "R3. таймаут спроби 0,3 с → правила",
+  "expect": [
+   "done",
+   "rules"
+  ],
+  "app_action": "хід done; провайдер rules, запасна сходинка True, спроб 0",
+  "user_sees": "розібрано правилами без моделі — перевірте таблицю уважніше",
+  "got": [
+   "done",
+   "rules"
+  ],
+  "log": {
+   "llm.attempt": 3,
+   "llm.request": 1,
+   "parse.rules_fallback": 1,
+   "scenario.done": 1,
+   "run.done": 1
+  },
+  "ok": true
+ },
+ {
+  "scenario": "R4. бюджет 0",
+  "expect": [
+   "http429",
+   "budget"
+  ],
+  "app_action": "HTTP 429, Retry-After=50949",
+  "user_sees": "Денний ліміт витрат на модель вичерпано. Ліміт відновиться 2026-12-04 00:00 UTC.",
+  "got": [
+   "http429",
+   "budget"
+  ],
+  "log": {},
+  "ok": true
+ },
+ {
+  "scenario": "R5. справжній виклик без збоїв",
+  "expect": [
+   "done",
+   "openai"
+  ],
+  "app_action": "хід done; провайдер openai, запасна сходинка False, спроб 1",
+  "user_sees": "результат",
+  "got": [
+   "done",
+   "openai"
+  ],
+  "log": {
+   "llm.attempt": 1,
+   "llm.request": 1,
+   "parse.valid": 1,
+   "scenario.done": 1,
+   "run.done": 1
+  },
+  "ok": true
+ }
+]
