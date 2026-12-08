@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "model": "intfloat/multilingual-e5-small",
+  "dim": 384,
+  "chunks": 127,
+  "created": "2026-11-17T11:47:53",
+  "fingerprint": "3ce5246cdb525ba7",
+  "backend": "local",
+  "query_prefix": "query: ",
+  "passage_prefix": "passage: ",
+  "chunk_size": 600,
+  "chunk_overlap": 100
+}
