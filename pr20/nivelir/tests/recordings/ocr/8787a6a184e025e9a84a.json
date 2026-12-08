@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-03T09:45:42+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_version": "ocr-v1-8f86657c",
+  "case": null,
+  "request": {
+    "messages": 2,
+    "image": true,
+    "chars": 81869
+  },
+  "text": "14.10 — дощ, роботи перенесено.\n\nНівелір здано на перевірку.",
+  "usage": {
+    "prompt_tokens": 1343,
+    "completion_tokens": 27
+  },
+  "finish_reason": "stop"
+}

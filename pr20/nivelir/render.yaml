@@ -1,0 +1,32 @@
+# Render Blueprint: New → Blueprint → цей репозиторій. Секрети (LLM_API_KEY,
+# APP_ACCESS_TOKEN) — у кабінеті Render, не тут (sync: false).
+services:
+  - type: web
+    name: nivelir
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: false
+    envVars:
+      - key: APP_ENV
+        value: prod
+      - key: LLM_PROVIDER
+        value: openai
+      - key: LLM_BASE_URL
+        value: https://generativelanguage.googleapis.com/v1beta/openai/
+      - key: LLM_MODEL
+        value: gemini-3.1-flash-lite
+      - key: LLM_FALLBACK
+        value: rules
+      - key: BUDGET_DAILY_USD
+        value: "0.50"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "6"
+      - key: LLM_MAX_CONCURRENT
+        value: "1"
+      - key: AI_ENABLED
+        value: "1"
+      - key: LLM_API_KEY
+        sync: false
+      - key: APP_ACCESS_TOKEN
+        sync: false

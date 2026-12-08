@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-03T09:41:56+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_version": "parse-v1-5d6cf106",
+  "case": null,
+  "request": {
+    "messages": 2,
+    "image": false,
+    "chars": 2075
+  },
+  "text": "{\n  \"start\": {\n    \"name\": \"Рп7\",\n    \"height_m\": 98.415\n  },\n  \"end\": {\n    \"name\": \"Рп8\",\n    \"height_m\": 99.027\n  },\n  \"closed_loop\": false,\n  \"stations\": [\n    {\n      \"n\": 1,\n      \"back_point\": null,\n      \"fore_point\": null,\n      \"back_mm\": 1405,\n      \"fore_mm\": 987,\n      \"distance_m\": null\n    },\n    {\n      \"n\": 2,\n      \"back_point\": null,\n      \"fore_point\": null,\n      \"back_mm\": 1622,\n      \"fore_mm\": 1310,\n      \"distance_m\": null\n    },\n    {\n      \"n\": 3,\n      \"back_point\": null,\n      \"fore_point\": null,\n      \"back_mm\": 1188,\n      \"fore_mm\": 720,\n      \"distance_m\": null\n    },\n    {\n      \"n\": 4,\n      \"back_point\": null,\n      \"fore_point\": null,\n      \"back_mm\": 950,\n      \"fore_mm\": 1540,\n      \"distance_m\": null\n    }\n  ],\n  \"missing\": [\n    \"distances\"\n  ],\n  \"unclear_stations\": []\n}",
+  "usage": {
+    "prompt_tokens": 773,
+    "completion_tokens": 371
+  },
+  "finish_reason": "stop"
+}
