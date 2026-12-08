@@ -1,0 +1,28 @@
+# Секрети й локальні налаштування
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Стан застосунку: сховище, журнал, кеш, лічильник бюджету
+data/
+logs/
+*.sqlite3
+*.db
+
+# Результати локальних прогонів, які не є звітними (звітні — в eval/runs/)
+eval/runs/_scratch/
+
+# Системне
+.DS_Store
+.idea/
+.vscode/
