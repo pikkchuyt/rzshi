@@ -1,0 +1,6 @@
+# Прямі залежності застосунку; точні версії з транзитивними — requirements.txt
+fastapi
+uvicorn
+pydantic
+openai
+python-dotenv
