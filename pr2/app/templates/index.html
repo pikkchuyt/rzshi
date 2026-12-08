@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Детекція обʼєктів</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 52rem; margin: 3rem auto; padding: 0 1rem; color: #1c1c1c; }
+    form { display: flex; gap: .75rem 1rem; align-items: center; margin: 1.5rem 0; flex-wrap: wrap; }
+    button { padding: .5rem 1rem; font-size: 1rem; cursor: pointer; }
+    button:disabled { cursor: progress; opacity: .6; }
+    label.threshold { display: flex; gap: .5rem; align-items: center; }
+    output { font-variant-numeric: tabular-nums; min-width: 2.5rem; }
+    #status { min-height: 1.5rem; margin: .5rem 0; }
+    #status.error { color: #b00020; }
+    #summary { font-size: 1.05rem; margin: 1rem 0 .5rem; }
+    #preview { max-width: 100%; height: auto; display: block; border: 1px solid #ccc; }
+    table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+    th, td { text-align: left; padding: .35rem .6rem; border-bottom: 1px solid #ddd; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .swatch { display: inline-block; width: .8rem; height: .8rem; margin-right: .4rem; vertical-align: -1px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <h1>Детекція обʼєктів</h1>
+
+  <form id="detect-form">
+    <input id="image" type="file" name="image" accept="image/*" required>
+    <label class="threshold">
+      Поріг упевненості
+      <input id="confidence" type="range" min="0.05" max="0.95" step="0.05" value="0.25">
+      <output id="confidence-value">0.25</output>
+    </label>
+    <button id="submit" type="submit">Знайти обʼєкти</button>
+  </form>
+
+  <div id="status" role="status"></div>
+
+  <section id="result" hidden>
+    <p id="summary"></p>
+    <canvas id="preview"></canvas>
+    <table id="objects">
+      <thead>
+        <tr>
+          <th>№</th>
+          <th>Клас</th>
+          <th class="num">Упевненість</th>
+          <th class="num">x1</th>
+          <th class="num">y1</th>
+          <th class="num">x2</th>
+          <th class="num">y2</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <script>
+    // Сторінка звертається до власного ендпоінта застосунку. Результат
+    // показано двома способами: рамками поверх зображення і таблицею
+    // з точними числами. Координати — пікселі вихідного зображення.
+    const form = document.getElementById('detect-form');
+    const fileInput = document.getElementById('image');
+    const slider = document.getElementById('confidence');
+    const sliderValue = document.getElementById('confidence-value');
+    const submit = document.getElementById('submit');
+    const status = document.getElementById('status');
+    const resultSection = document.getElementById('result');
+    const summary = document.getElementById('summary');
+    const canvas = document.getElementById('preview');
+    const tbody = document.querySelector('#objects tbody');
+
+    const COLORS = ['#d62728', '#1f77b4', '#2ca02c', '#ff7f0e', '#9467bd', '#8c564b', '#e377c2', '#17becf'];
+    const colorFor = (classId) => COLORS[classId % COLORS.length];
+
+    slider.addEventListener('input', () => {
+      sliderValue.textContent = Number(slider.value).toFixed(2);
+    });
+
+    function showStatus(text, isError = false) {
+      status.className = isError ? 'error' : '';
+      status.textContent = text;
+    }
+
+    // Текст помилки сервер віддає в полі detail: рядком для наших помилок
+    // і списком — для помилок валідації FastAPI (статус 422).
+    function errorText(payload, httpStatus) {
+      const detail = payload && payload.detail;
+      if (typeof detail === 'string') return detail;
+      if (Array.isArray(detail)) return detail.map((item) => item.msg).join('; ');
+      return 'Сервер відповів зі статусом ' + httpStatus + '.';
+    }
+
+    function drawBoxes(bitmap, payload) {
+      // Малюємо в розмірі, який повідомив сервер: саме в цій системі
+      // координат задані рамки (з урахуванням повороту з EXIF).
+      canvas.width = payload.image.width;
+      canvas.height = payload.image.height;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+
+      const scale = Math.max(canvas.width, canvas.height) / 800;
+      const fontSize = Math.round(14 * scale);
+      ctx.lineWidth = Math.max(2, 2.5 * scale);
+      ctx.font = fontSize + 'px system-ui, sans-serif';
+      ctx.textBaseline = 'top';
+
+      payload.objects.forEach((object, index) => {
+        const { x1, y1, x2, y2 } = object.box;
+        const color = colorFor(object.class_id);
+        ctx.strokeStyle = color;
+        ctx.strokeRect(x1, y1, x2 - x1, y2 - y1);
+
+        const label = (index + 1) + '. ' + object.class_name + ' ' + Math.round(object.confidence * 100) + '%';
+        const labelWidth = ctx.measureText(label).width + 8 * scale;
+        const labelHeight = fontSize + 6 * scale;
+        const labelY = y1 >= labelHeight ? y1 - labelHeight : y1;
+        ctx.fillStyle = color;
+        ctx.fillRect(x1, labelY, labelWidth, labelHeight);
+        ctx.fillStyle = '#fff';
+        ctx.fillText(label, x1 + 4 * scale, labelY + 3 * scale);
+      });
+    }
+
+    function fillTable(objects) {
+      tbody.replaceChildren();
+      objects.forEach((object, index) => {
+        const row = tbody.insertRow();
+        row.insertCell().textContent = index + 1;
+
+        const nameCell = row.insertCell();
+        const swatch = document.createElement('span');
+        swatch.className = 'swatch';
+        swatch.style.background = colorFor(object.class_id);
+        nameCell.append(swatch, object.class_name);
+
+        const cells = [
+          (object.confidence * 100).toFixed(1) + '%',
+          object.box.x1, object.box.y1, object.box.x2, object.box.y2,
+        ];
+        for (const value of cells) {
+          const cell = row.insertCell();
+          cell.className = 'num';
+          cell.textContent = typeof value === 'number' ? Math.round(value) : value;
+        }
+      });
+    }
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const file = fileInput.files[0];
+      if (!file) return;
+
+      const data = new FormData();
+      data.append('image', file);
+
+      submit.disabled = true;
+      resultSection.hidden = true;
+      showStatus('Обробка…');
+
+      try {
+        const url = '/api/detect?confidence=' + encodeURIComponent(slider.value);
+        const response = await fetch(url, { method: 'POST', body: data });
+        const payload = await response.json().catch(() => null);
+
+        if (!response.ok) {
+          showStatus('Помилка: ' + errorText(payload, response.status), true);
+          return;
+        }
+
+        const bitmap = await createImageBitmap(file, { imageOrientation: 'from-image' });
+        drawBoxes(bitmap, payload);
+        fillTable(payload.objects);
+
+        summary.textContent =
+          'Знайдено обʼєктів: ' + payload.count +
+          ' · час inference: ' + payload.inference_ms.toFixed(1) + ' мс' +
+          ' · поріг: ' + payload.confidence_threshold.toFixed(2);
+        document.getElementById('objects').hidden = payload.count === 0;
+        resultSection.hidden = false;
+        showStatus(payload.count === 0 ? 'За цим порогом на зображенні нічого не знайдено.' : '');
+      } catch (error) {
+        showStatus('Не вдалося звернутися до сервера.', true);
+      } finally {
+        submit.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

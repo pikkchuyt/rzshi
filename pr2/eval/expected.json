@@ -1,0 +1,44 @@
+{
+  "_комент": "Очікуваний вміст зображень набору. Назви класів — з COCO. Порівняння виконує eval/run_eval.py.",
+  "images": [
+    {
+      "file": "images/street-bus.jpg",
+      "expected": ["bus", "person", "person", "person", "person"],
+      "note": "автобус і четверо пішоходів; двоє з них обрізані краями кадру (ліворуч видно лише руку й бік, праворуч — половину постаті)"
+    },
+    {
+      "file": "images/porch-dog.jpg",
+      "expected": ["dog", "bicycle", "truck", "motorcycle"],
+      "note": "собака частково перекриває велосипед; на вулиці білий пікап; мотоцикл дрібний, удалині й обрізаний краєм кадру"
+    },
+    {
+      "file": "images/porch-dog-dark.jpg",
+      "expected": ["dog", "bicycle", "truck", "motorcycle"],
+      "note": "той самий кадр, але затемнений до 25% яскравості й розмитий — погане освітлення й розмиття"
+    },
+    {
+      "file": "images/horses.jpg",
+      "expected": ["horse", "horse", "horse", "horse", "horse"],
+      "note": "пʼять коней одного класу поруч; сірий кінь у центрі майже повністю перекритий гнідим — перевіряє дублі й пропуски"
+    },
+    {
+      "file": "images/beach-kites.jpg",
+      "expected": [
+        "kite", "kite", "kite", "kite", "kite", "kite", "kite",
+        "person", "person", "person", "person", "person",
+        "person", "person", "person", "person", "person"
+      ],
+      "note": "дрібні обʼєкти вдалині: сім повітряних зміїв (один ледь помітний) і десятеро людей — двоє на передньому плані, решта дрібні на пляжі й у воді"
+    },
+    {
+      "file": "images/mandrill.jpg",
+      "expected": [],
+      "note": "мандрил великим планом — такого класу в COCO немає; дивимося, чим модель його назве"
+    },
+    {
+      "file": "images/empty-wall.jpg",
+      "expected": [],
+      "note": "порожня стіна, жодного обʼєкта; перевіряє хибні спрацювання"
+    }
+  ]
+}

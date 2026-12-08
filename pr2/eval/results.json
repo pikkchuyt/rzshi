@@ -1,0 +1,1644 @@
+[
+  {
+    "file": "images/street-bus.jpg",
+    "threshold": 0.1,
+    "inference_ms": 71.4,
+    "expected": 5,
+    "found": 6,
+    "matched": 5,
+    "missed": {},
+    "extra": {
+      "stop sign": 1
+    },
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 5,
+        "class_name": "bus",
+        "confidence": 0.873,
+        "box": {
+          "x1": 22.9,
+          "y1": 231.3,
+          "x2": 805.0,
+          "y2": 756.8
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.866,
+        "box": {
+          "x1": 48.6,
+          "y1": 398.6,
+          "x2": 245.3,
+          "y2": 902.7
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.853,
+        "box": {
+          "x1": 669.5,
+          "y1": 392.2,
+          "x2": 809.7,
+          "y2": 877.0
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.825,
+        "box": {
+          "x1": 221.5,
+          "y1": 405.8,
+          "x2": 345.0,
+          "y2": 857.5
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.261,
+        "box": {
+          "x1": 0.0,
+          "y1": 550.5,
+          "x2": 63.0,
+          "y2": 873.4
+        }
+      },
+      {
+        "class_id": 11,
+        "class_name": "stop sign",
+        "confidence": 0.255,
+        "box": {
+          "x1": 0.1,
+          "y1": 254.5,
+          "x2": 32.6,
+          "y2": 324.9
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/street-bus.jpg",
+    "threshold": 0.25,
+    "inference_ms": 66.4,
+    "expected": 5,
+    "found": 6,
+    "matched": 5,
+    "missed": {},
+    "extra": {
+      "stop sign": 1
+    },
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 5,
+        "class_name": "bus",
+        "confidence": 0.873,
+        "box": {
+          "x1": 22.9,
+          "y1": 231.3,
+          "x2": 805.0,
+          "y2": 756.8
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.866,
+        "box": {
+          "x1": 48.6,
+          "y1": 398.6,
+          "x2": 245.3,
+          "y2": 902.7
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.853,
+        "box": {
+          "x1": 669.5,
+          "y1": 392.2,
+          "x2": 809.7,
+          "y2": 877.0
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.825,
+        "box": {
+          "x1": 221.5,
+          "y1": 405.8,
+          "x2": 345.0,
+          "y2": 857.5
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.261,
+        "box": {
+          "x1": 0.0,
+          "y1": 550.5,
+          "x2": 63.0,
+          "y2": 873.4
+        }
+      },
+      {
+        "class_id": 11,
+        "class_name": "stop sign",
+        "confidence": 0.255,
+        "box": {
+          "x1": 0.1,
+          "y1": 254.5,
+          "x2": 32.6,
+          "y2": 324.9
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/street-bus.jpg",
+    "threshold": 0.5,
+    "inference_ms": 64.4,
+    "expected": 5,
+    "found": 4,
+    "matched": 4,
+    "missed": {
+      "person": 1
+    },
+    "extra": {},
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 5,
+        "class_name": "bus",
+        "confidence": 0.873,
+        "box": {
+          "x1": 22.9,
+          "y1": 231.3,
+          "x2": 805.0,
+          "y2": 756.8
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.866,
+        "box": {
+          "x1": 48.6,
+          "y1": 398.6,
+          "x2": 245.3,
+          "y2": 902.7
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.853,
+        "box": {
+          "x1": 669.5,
+          "y1": 392.2,
+          "x2": 809.7,
+          "y2": 877.0
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.825,
+        "box": {
+          "x1": 221.5,
+          "y1": 405.8,
+          "x2": 345.0,
+          "y2": 857.5
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/street-bus.jpg",
+    "threshold": 0.7,
+    "inference_ms": 62.6,
+    "expected": 5,
+    "found": 4,
+    "matched": 4,
+    "missed": {
+      "person": 1
+    },
+    "extra": {},
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 5,
+        "class_name": "bus",
+        "confidence": 0.873,
+        "box": {
+          "x1": 22.9,
+          "y1": 231.3,
+          "x2": 805.0,
+          "y2": 756.8
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.866,
+        "box": {
+          "x1": 48.6,
+          "y1": 398.6,
+          "x2": 245.3,
+          "y2": 902.7
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.853,
+        "box": {
+          "x1": 669.5,
+          "y1": 392.2,
+          "x2": 809.7,
+          "y2": 877.0
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.825,
+        "box": {
+          "x1": 221.5,
+          "y1": 405.8,
+          "x2": 345.0,
+          "y2": 857.5
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/porch-dog.jpg",
+    "threshold": 0.1,
+    "inference_ms": 92.3,
+    "expected": 4,
+    "found": 4,
+    "matched": 3,
+    "missed": {
+      "motorcycle": 1
+    },
+    "extra": {
+      "car": 1
+    },
+    "overlaps": [
+      "car 0.53 / truck 0.51 (IoU 0.99)"
+    ],
+    "objects": [
+      {
+        "class_id": 16,
+        "class_name": "dog",
+        "confidence": 0.908,
+        "box": {
+          "x1": 131.1,
+          "y1": 219.9,
+          "x2": 309.3,
+          "y2": 541.8
+        }
+      },
+      {
+        "class_id": 1,
+        "class_name": "bicycle",
+        "confidence": 0.889,
+        "box": {
+          "x1": 130.6,
+          "y1": 139.6,
+          "x2": 568.3,
+          "y2": 420.8
+        }
+      },
+      {
+        "class_id": 2,
+        "class_name": "car",
+        "confidence": 0.531,
+        "box": {
+          "x1": 467.5,
+          "y1": 74.8,
+          "x2": 692.1,
+          "y2": 171.7
+        }
+      },
+      {
+        "class_id": 7,
+        "class_name": "truck",
+        "confidence": 0.509,
+        "box": {
+          "x1": 467.2,
+          "y1": 74.5,
+          "x2": 692.6,
+          "y2": 171.8
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/porch-dog.jpg",
+    "threshold": 0.25,
+    "inference_ms": 87.8,
+    "expected": 4,
+    "found": 4,
+    "matched": 3,
+    "missed": {
+      "motorcycle": 1
+    },
+    "extra": {
+      "car": 1
+    },
+    "overlaps": [
+      "car 0.53 / truck 0.51 (IoU 0.99)"
+    ],
+    "objects": [
+      {
+        "class_id": 16,
+        "class_name": "dog",
+        "confidence": 0.908,
+        "box": {
+          "x1": 131.1,
+          "y1": 219.9,
+          "x2": 309.3,
+          "y2": 541.8
+        }
+      },
+      {
+        "class_id": 1,
+        "class_name": "bicycle",
+        "confidence": 0.889,
+        "box": {
+          "x1": 130.6,
+          "y1": 139.6,
+          "x2": 568.3,
+          "y2": 420.8
+        }
+      },
+      {
+        "class_id": 2,
+        "class_name": "car",
+        "confidence": 0.531,
+        "box": {
+          "x1": 467.5,
+          "y1": 74.8,
+          "x2": 692.1,
+          "y2": 171.7
+        }
+      },
+      {
+        "class_id": 7,
+        "class_name": "truck",
+        "confidence": 0.509,
+        "box": {
+          "x1": 467.2,
+          "y1": 74.5,
+          "x2": 692.6,
+          "y2": 171.8
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/porch-dog.jpg",
+    "threshold": 0.5,
+    "inference_ms": 90.9,
+    "expected": 4,
+    "found": 4,
+    "matched": 3,
+    "missed": {
+      "motorcycle": 1
+    },
+    "extra": {
+      "car": 1
+    },
+    "overlaps": [
+      "car 0.53 / truck 0.51 (IoU 0.99)"
+    ],
+    "objects": [
+      {
+        "class_id": 16,
+        "class_name": "dog",
+        "confidence": 0.908,
+        "box": {
+          "x1": 131.1,
+          "y1": 219.9,
+          "x2": 309.3,
+          "y2": 541.8
+        }
+      },
+      {
+        "class_id": 1,
+        "class_name": "bicycle",
+        "confidence": 0.889,
+        "box": {
+          "x1": 130.6,
+          "y1": 139.6,
+          "x2": 568.3,
+          "y2": 420.8
+        }
+      },
+      {
+        "class_id": 2,
+        "class_name": "car",
+        "confidence": 0.531,
+        "box": {
+          "x1": 467.5,
+          "y1": 74.8,
+          "x2": 692.1,
+          "y2": 171.7
+        }
+      },
+      {
+        "class_id": 7,
+        "class_name": "truck",
+        "confidence": 0.509,
+        "box": {
+          "x1": 467.2,
+          "y1": 74.5,
+          "x2": 692.6,
+          "y2": 171.8
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/porch-dog.jpg",
+    "threshold": 0.7,
+    "inference_ms": 70.4,
+    "expected": 4,
+    "found": 2,
+    "matched": 2,
+    "missed": {
+      "truck": 1,
+      "motorcycle": 1
+    },
+    "extra": {},
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 16,
+        "class_name": "dog",
+        "confidence": 0.908,
+        "box": {
+          "x1": 131.1,
+          "y1": 219.9,
+          "x2": 309.3,
+          "y2": 541.8
+        }
+      },
+      {
+        "class_id": 1,
+        "class_name": "bicycle",
+        "confidence": 0.889,
+        "box": {
+          "x1": 130.6,
+          "y1": 139.6,
+          "x2": 568.3,
+          "y2": 420.8
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/porch-dog-dark.jpg",
+    "threshold": 0.1,
+    "inference_ms": 66.9,
+    "expected": 4,
+    "found": 4,
+    "matched": 2,
+    "missed": {
+      "truck": 1,
+      "motorcycle": 1
+    },
+    "extra": {
+      "car": 1,
+      "cat": 1
+    },
+    "overlaps": [
+      "dog 0.54 / cat 0.28 (IoU 0.98)"
+    ],
+    "objects": [
+      {
+        "class_id": 1,
+        "class_name": "bicycle",
+        "confidence": 0.852,
+        "box": {
+          "x1": 137.8,
+          "y1": 137.0,
+          "x2": 568.2,
+          "y2": 421.9
+        }
+      },
+      {
+        "class_id": 2,
+        "class_name": "car",
+        "confidence": 0.673,
+        "box": {
+          "x1": 468.0,
+          "y1": 74.5,
+          "x2": 688.3,
+          "y2": 171.5
+        }
+      },
+      {
+        "class_id": 16,
+        "class_name": "dog",
+        "confidence": 0.535,
+        "box": {
+          "x1": 129.8,
+          "y1": 220.9,
+          "x2": 309.1,
+          "y2": 539.7
+        }
+      },
+      {
+        "class_id": 15,
+        "class_name": "cat",
+        "confidence": 0.279,
+        "box": {
+          "x1": 130.6,
+          "y1": 223.3,
+          "x2": 311.2,
+          "y2": 539.7
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/porch-dog-dark.jpg",
+    "threshold": 0.25,
+    "inference_ms": 61.7,
+    "expected": 4,
+    "found": 4,
+    "matched": 2,
+    "missed": {
+      "truck": 1,
+      "motorcycle": 1
+    },
+    "extra": {
+      "car": 1,
+      "cat": 1
+    },
+    "overlaps": [
+      "dog 0.54 / cat 0.28 (IoU 0.98)"
+    ],
+    "objects": [
+      {
+        "class_id": 1,
+        "class_name": "bicycle",
+        "confidence": 0.852,
+        "box": {
+          "x1": 137.8,
+          "y1": 137.0,
+          "x2": 568.2,
+          "y2": 421.9
+        }
+      },
+      {
+        "class_id": 2,
+        "class_name": "car",
+        "confidence": 0.673,
+        "box": {
+          "x1": 468.0,
+          "y1": 74.5,
+          "x2": 688.3,
+          "y2": 171.5
+        }
+      },
+      {
+        "class_id": 16,
+        "class_name": "dog",
+        "confidence": 0.535,
+        "box": {
+          "x1": 129.8,
+          "y1": 220.9,
+          "x2": 309.1,
+          "y2": 539.7
+        }
+      },
+      {
+        "class_id": 15,
+        "class_name": "cat",
+        "confidence": 0.279,
+        "box": {
+          "x1": 130.6,
+          "y1": 223.3,
+          "x2": 311.2,
+          "y2": 539.7
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/porch-dog-dark.jpg",
+    "threshold": 0.5,
+    "inference_ms": 60.8,
+    "expected": 4,
+    "found": 3,
+    "matched": 2,
+    "missed": {
+      "truck": 1,
+      "motorcycle": 1
+    },
+    "extra": {
+      "car": 1
+    },
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 1,
+        "class_name": "bicycle",
+        "confidence": 0.852,
+        "box": {
+          "x1": 137.8,
+          "y1": 137.0,
+          "x2": 568.2,
+          "y2": 421.9
+        }
+      },
+      {
+        "class_id": 2,
+        "class_name": "car",
+        "confidence": 0.673,
+        "box": {
+          "x1": 468.0,
+          "y1": 74.5,
+          "x2": 688.3,
+          "y2": 171.5
+        }
+      },
+      {
+        "class_id": 16,
+        "class_name": "dog",
+        "confidence": 0.535,
+        "box": {
+          "x1": 129.8,
+          "y1": 220.9,
+          "x2": 309.1,
+          "y2": 539.7
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/porch-dog-dark.jpg",
+    "threshold": 0.7,
+    "inference_ms": 63.0,
+    "expected": 4,
+    "found": 1,
+    "matched": 1,
+    "missed": {
+      "dog": 1,
+      "truck": 1,
+      "motorcycle": 1
+    },
+    "extra": {},
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 1,
+        "class_name": "bicycle",
+        "confidence": 0.852,
+        "box": {
+          "x1": 137.8,
+          "y1": 137.0,
+          "x2": 568.2,
+          "y2": 421.9
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/horses.jpg",
+    "threshold": 0.1,
+    "inference_ms": 67.6,
+    "expected": 5,
+    "found": 7,
+    "matched": 5,
+    "missed": {},
+    "extra": {
+      "horse": 2
+    },
+    "overlaps": [
+      "horse 0.67 / horse 0.40 (IoU 0.46)"
+    ],
+    "objects": [
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.901,
+        "box": {
+          "x1": 435.3,
+          "y1": 211.4,
+          "x2": 596.2,
+          "y2": 349.0
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.873,
+        "box": {
+          "x1": 1.1,
+          "y1": 191.2,
+          "x2": 315.8,
+          "y2": 412.8
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.667,
+        "box": {
+          "x1": 0.7,
+          "y1": 187.0,
+          "x2": 152.5,
+          "y2": 280.9
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.601,
+        "box": {
+          "x1": 259.8,
+          "y1": 200.9,
+          "x2": 456.0,
+          "y2": 363.7
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.397,
+        "box": {
+          "x1": 0.0,
+          "y1": 186.8,
+          "x2": 152.6,
+          "y2": 389.4
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.246,
+        "box": {
+          "x1": 371.0,
+          "y1": 212.7,
+          "x2": 456.6,
+          "y2": 323.4
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.141,
+        "box": {
+          "x1": 277.7,
+          "y1": 160.2,
+          "x2": 577.4,
+          "y2": 338.4
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/horses.jpg",
+    "threshold": 0.25,
+    "inference_ms": 57.9,
+    "expected": 5,
+    "found": 5,
+    "matched": 5,
+    "missed": {},
+    "extra": {},
+    "overlaps": [
+      "horse 0.67 / horse 0.40 (IoU 0.46)"
+    ],
+    "objects": [
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.901,
+        "box": {
+          "x1": 435.3,
+          "y1": 211.4,
+          "x2": 596.2,
+          "y2": 349.0
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.873,
+        "box": {
+          "x1": 1.1,
+          "y1": 191.2,
+          "x2": 315.8,
+          "y2": 412.8
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.667,
+        "box": {
+          "x1": 0.7,
+          "y1": 187.0,
+          "x2": 152.5,
+          "y2": 280.9
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.601,
+        "box": {
+          "x1": 259.8,
+          "y1": 200.9,
+          "x2": 456.0,
+          "y2": 363.7
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.397,
+        "box": {
+          "x1": 0.0,
+          "y1": 186.8,
+          "x2": 152.6,
+          "y2": 389.4
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/horses.jpg",
+    "threshold": 0.5,
+    "inference_ms": 59.5,
+    "expected": 5,
+    "found": 4,
+    "matched": 4,
+    "missed": {
+      "horse": 1
+    },
+    "extra": {},
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.901,
+        "box": {
+          "x1": 435.3,
+          "y1": 211.4,
+          "x2": 596.2,
+          "y2": 349.0
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.873,
+        "box": {
+          "x1": 1.1,
+          "y1": 191.2,
+          "x2": 315.8,
+          "y2": 412.8
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.667,
+        "box": {
+          "x1": 0.7,
+          "y1": 187.0,
+          "x2": 152.5,
+          "y2": 280.9
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.601,
+        "box": {
+          "x1": 259.8,
+          "y1": 200.9,
+          "x2": 456.0,
+          "y2": 363.7
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/horses.jpg",
+    "threshold": 0.7,
+    "inference_ms": 56.8,
+    "expected": 5,
+    "found": 2,
+    "matched": 2,
+    "missed": {
+      "horse": 3
+    },
+    "extra": {},
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.901,
+        "box": {
+          "x1": 435.3,
+          "y1": 211.4,
+          "x2": 596.2,
+          "y2": 349.0
+        }
+      },
+      {
+        "class_id": 17,
+        "class_name": "horse",
+        "confidence": 0.873,
+        "box": {
+          "x1": 1.1,
+          "y1": 191.2,
+          "x2": 315.8,
+          "y2": 412.8
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/beach-kites.jpg",
+    "threshold": 0.1,
+    "inference_ms": 63.0,
+    "expected": 17,
+    "found": 19,
+    "matched": 16,
+    "missed": {
+      "kite": 1
+    },
+    "extra": {
+      "person": 3
+    },
+    "overlaps": [
+      "person 0.27 / person 0.18 (IoU 0.48)",
+      "person 0.18 / person 0.11 (IoU 0.46)"
+    ],
+    "objects": [
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.894,
+        "box": {
+          "x1": 592.6,
+          "y1": 78.3,
+          "x2": 670.1,
+          "y2": 151.6
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.844,
+        "box": {
+          "x1": 111.5,
+          "y1": 611.2,
+          "x2": 165.4,
+          "y2": 760.7
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.81,
+        "box": {
+          "x1": 215.3,
+          "y1": 699.1,
+          "x2": 270.9,
+          "y2": 859.3
+        }
+      },
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.791,
+        "box": {
+          "x1": 279.4,
+          "y1": 238.2,
+          "x2": 305.0,
+          "y2": 282.5
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.648,
+        "box": {
+          "x1": 82.2,
+          "y1": 506.8,
+          "x2": 105.4,
+          "y2": 565.6
+        }
+      },
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.536,
+        "box": {
+          "x1": 1083.6,
+          "y1": 393.4,
+          "x2": 1100.3,
+          "y2": 424.4
+        }
+      },
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.476,
+        "box": {
+          "x1": 576.6,
+          "y1": 344.0,
+          "x2": 602.0,
+          "y2": 371.3
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.46,
+        "box": {
+          "x1": 539.7,
+          "y1": 518.1,
+          "x2": 555.6,
+          "y2": 534.5
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.456,
+        "box": {
+          "x1": 177.4,
+          "y1": 539.2,
+          "x2": 194.6,
+          "y2": 572.9
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.455,
+        "box": {
+          "x1": 35.6,
+          "y1": 510.5,
+          "x2": 53.7,
+          "y2": 554.8
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.271,
+        "box": {
+          "x1": 517.3,
+          "y1": 498.3,
+          "x2": 536.4,
+          "y2": 533.7
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.255,
+        "box": {
+          "x1": 345.4,
+          "y1": 484.3,
+          "x2": 356.3,
+          "y2": 504.5
+        }
+      },
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.253,
+        "box": {
+          "x1": 469.3,
+          "y1": 340.5,
+          "x2": 484.3,
+          "y2": 360.0
+        }
+      },
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.244,
+        "box": {
+          "x1": 304.4,
+          "y1": 374.2,
+          "x2": 326.4,
+          "y2": 413.6
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.226,
+        "box": {
+          "x1": 1205.4,
+          "y1": 450.2,
+          "x2": 1215.5,
+          "y2": 462.9
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.205,
+        "box": {
+          "x1": 23.1,
+          "y1": 530.7,
+          "x2": 35.6,
+          "y2": 552.4
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.178,
+        "box": {
+          "x1": 511.0,
+          "y1": 507.4,
+          "x2": 542.9,
+          "y2": 534.9
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.149,
+        "box": {
+          "x1": 760.3,
+          "y1": 377.0,
+          "x2": 771.7,
+          "y2": 394.1
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.107,
+        "box": {
+          "x1": 516.3,
+          "y1": 499.4,
+          "x2": 557.0,
+          "y2": 535.2
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/beach-kites.jpg",
+    "threshold": 0.25,
+    "inference_ms": 107.4,
+    "expected": 17,
+    "found": 13,
+    "matched": 13,
+    "missed": {
+      "kite": 2,
+      "person": 2
+    },
+    "extra": {},
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.894,
+        "box": {
+          "x1": 592.6,
+          "y1": 78.3,
+          "x2": 670.1,
+          "y2": 151.6
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.844,
+        "box": {
+          "x1": 111.5,
+          "y1": 611.2,
+          "x2": 165.4,
+          "y2": 760.7
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.81,
+        "box": {
+          "x1": 215.3,
+          "y1": 699.1,
+          "x2": 270.9,
+          "y2": 859.3
+        }
+      },
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.791,
+        "box": {
+          "x1": 279.4,
+          "y1": 238.2,
+          "x2": 305.0,
+          "y2": 282.5
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.648,
+        "box": {
+          "x1": 82.2,
+          "y1": 506.8,
+          "x2": 105.4,
+          "y2": 565.6
+        }
+      },
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.536,
+        "box": {
+          "x1": 1083.6,
+          "y1": 393.4,
+          "x2": 1100.3,
+          "y2": 424.4
+        }
+      },
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.476,
+        "box": {
+          "x1": 576.6,
+          "y1": 344.0,
+          "x2": 602.0,
+          "y2": 371.3
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.46,
+        "box": {
+          "x1": 539.7,
+          "y1": 518.1,
+          "x2": 555.6,
+          "y2": 534.5
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.456,
+        "box": {
+          "x1": 177.4,
+          "y1": 539.2,
+          "x2": 194.6,
+          "y2": 572.9
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.455,
+        "box": {
+          "x1": 35.6,
+          "y1": 510.5,
+          "x2": 53.7,
+          "y2": 554.8
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.271,
+        "box": {
+          "x1": 517.3,
+          "y1": 498.3,
+          "x2": 536.4,
+          "y2": 533.7
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.255,
+        "box": {
+          "x1": 345.4,
+          "y1": 484.3,
+          "x2": 356.3,
+          "y2": 504.5
+        }
+      },
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.253,
+        "box": {
+          "x1": 469.3,
+          "y1": 340.5,
+          "x2": 484.3,
+          "y2": 360.0
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/beach-kites.jpg",
+    "threshold": 0.5,
+    "inference_ms": 76.4,
+    "expected": 17,
+    "found": 6,
+    "matched": 6,
+    "missed": {
+      "kite": 4,
+      "person": 7
+    },
+    "extra": {},
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.894,
+        "box": {
+          "x1": 592.6,
+          "y1": 78.3,
+          "x2": 670.1,
+          "y2": 151.6
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.844,
+        "box": {
+          "x1": 111.5,
+          "y1": 611.2,
+          "x2": 165.4,
+          "y2": 760.7
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.81,
+        "box": {
+          "x1": 215.3,
+          "y1": 699.1,
+          "x2": 270.9,
+          "y2": 859.3
+        }
+      },
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.791,
+        "box": {
+          "x1": 279.4,
+          "y1": 238.2,
+          "x2": 305.0,
+          "y2": 282.5
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.648,
+        "box": {
+          "x1": 82.2,
+          "y1": 506.8,
+          "x2": 105.4,
+          "y2": 565.6
+        }
+      },
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.536,
+        "box": {
+          "x1": 1083.6,
+          "y1": 393.4,
+          "x2": 1100.3,
+          "y2": 424.4
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/beach-kites.jpg",
+    "threshold": 0.7,
+    "inference_ms": 63.2,
+    "expected": 17,
+    "found": 4,
+    "matched": 4,
+    "missed": {
+      "kite": 5,
+      "person": 8
+    },
+    "extra": {},
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.894,
+        "box": {
+          "x1": 592.6,
+          "y1": 78.3,
+          "x2": 670.1,
+          "y2": 151.6
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.844,
+        "box": {
+          "x1": 111.5,
+          "y1": 611.2,
+          "x2": 165.4,
+          "y2": 760.7
+        }
+      },
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.81,
+        "box": {
+          "x1": 215.3,
+          "y1": 699.1,
+          "x2": 270.9,
+          "y2": 859.3
+        }
+      },
+      {
+        "class_id": 33,
+        "class_name": "kite",
+        "confidence": 0.791,
+        "box": {
+          "x1": 279.4,
+          "y1": 238.2,
+          "x2": 305.0,
+          "y2": 282.5
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/mandrill.jpg",
+    "threshold": 0.1,
+    "inference_ms": 101.7,
+    "expected": 0,
+    "found": 2,
+    "matched": 0,
+    "missed": {},
+    "extra": {
+      "person": 1,
+      "tie": 1
+    },
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.445,
+        "box": {
+          "x1": 47.3,
+          "y1": 22.8,
+          "x2": 508.3,
+          "y2": 496.3
+        }
+      },
+      {
+        "class_id": 27,
+        "class_name": "tie",
+        "confidence": 0.177,
+        "box": {
+          "x1": 145.3,
+          "y1": 56.3,
+          "x2": 339.1,
+          "y2": 488.8
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/mandrill.jpg",
+    "threshold": 0.25,
+    "inference_ms": 106.1,
+    "expected": 0,
+    "found": 1,
+    "matched": 0,
+    "missed": {},
+    "extra": {
+      "person": 1
+    },
+    "overlaps": [],
+    "objects": [
+      {
+        "class_id": 0,
+        "class_name": "person",
+        "confidence": 0.445,
+        "box": {
+          "x1": 47.3,
+          "y1": 22.8,
+          "x2": 508.3,
+          "y2": 496.3
+        }
+      }
+    ]
+  },
+  {
+    "file": "images/mandrill.jpg",
+    "threshold": 0.5,
+    "inference_ms": 104.5,
+    "expected": 0,
+    "found": 0,
+    "matched": 0,
+    "missed": {},
+    "extra": {},
+    "overlaps": [],
+    "objects": []
+  },
+  {
+    "file": "images/mandrill.jpg",
+    "threshold": 0.7,
+    "inference_ms": 103.6,
+    "expected": 0,
+    "found": 0,
+    "matched": 0,
+    "missed": {},
+    "extra": {},
+    "overlaps": [],
+    "objects": []
+  },
+  {
+    "file": "images/empty-wall.jpg",
+    "threshold": 0.1,
+    "inference_ms": 82.4,
+    "expected": 0,
+    "found": 0,
+    "matched": 0,
+    "missed": {},
+    "extra": {},
+    "overlaps": [],
+    "objects": []
+  },
+  {
+    "file": "images/empty-wall.jpg",
+    "threshold": 0.25,
+    "inference_ms": 87.5,
+    "expected": 0,
+    "found": 0,
+    "matched": 0,
+    "missed": {},
+    "extra": {},
+    "overlaps": [],
+    "objects": []
+  },
+  {
+    "file": "images/empty-wall.jpg",
+    "threshold": 0.5,
+    "inference_ms": 79.1,
+    "expected": 0,
+    "found": 0,
+    "matched": 0,
+    "missed": {},
+    "extra": {},
+    "overlaps": [],
+    "objects": []
+  },
+  {
+    "file": "images/empty-wall.jpg",
+    "threshold": 0.7,
+    "inference_ms": 64.3,
+    "expected": 0,
+    "found": 0,
+    "matched": 0,
+    "missed": {},
+    "extra": {},
+    "overlaps": [],
+    "objects": []
+  }
+]
