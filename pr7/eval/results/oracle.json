@@ -1,0 +1,7387 @@
+{
+ "config": {
+  "label": "oracle",
+  "oracle": true,
+  "model": "gemini-3.1-flash-lite",
+  "image_max_side": 1600,
+  "image_format": "png",
+  "response_format": "json_schema",
+  "started": "2026-11-17 11:52:44"
+ },
+ "rows": [
+  {
+   "file": "clean/rahunok-01.png",
+   "variant": "clean",
+   "source": "rahunok-01",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-10"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "оа-0917",
+     "got": "оа-0917",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-03",
+     "got": "2026-09-03",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-10",
+     "got": "2026-09-10",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «оріон аудіо дистрибуція»",
+     "got": "тов «оріон аудіо дистрибуція»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "38124779",
+     "got": "38124779",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA663510050000026004017723561",
+     "got": "UA663510050000026004017723561",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "92437.50",
+     "got": "92437.50",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "18487.50",
+     "got": "18487.50",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "110925.00",
+     "got": "110925.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "навушники бездротові оріон x2, чорні",
+     "got": "навушники бездротові оріон x2, чорні",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "57500.00",
+     "got": "57500.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "навушники бездротові оріон x2, білі",
+     "got": "навушники бездротові оріон x2, білі",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "28750.00",
+     "got": "28750.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "чохол-зарядка для оріон x2",
+     "got": "чохол-зарядка для оріон x2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "15",
+     "got": "15",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "412.50",
+     "got": "412.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "6187.50",
+     "got": "6187.50",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-01-blur.jpg",
+   "variant": "blur",
+   "source": "rahunok-01",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-10"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "оа-0917",
+     "got": "оа-0917",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-03",
+     "got": "2026-09-03",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-10",
+     "got": "2026-09-10",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «оріон аудіо дистрибуція»",
+     "got": "тов «оріон аудіо дистрибуція»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "38124779",
+     "got": "38124779",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA663510050000026004017723561",
+     "got": "UA663510050000026004017723561",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "92437.50",
+     "got": "92437.50",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "18487.50",
+     "got": "18487.50",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "110925.00",
+     "got": "110925.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "навушники бездротові оріон x2, чорні",
+     "got": "навушники бездротові оріон x2, чорні",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "57500.00",
+     "got": "57500.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "навушники бездротові оріон x2, білі",
+     "got": "навушники бездротові оріон x2, білі",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "28750.00",
+     "got": "28750.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "чохол-зарядка для оріон x2",
+     "got": "чохол-зарядка для оріон x2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "15",
+     "got": "15",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "412.50",
+     "got": "412.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "6187.50",
+     "got": "6187.50",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-01-lowres.jpg",
+   "variant": "lowres",
+   "source": "rahunok-01",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-10"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "оа-0917",
+     "got": "оа-0917",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-03",
+     "got": "2026-09-03",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-10",
+     "got": "2026-09-10",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «оріон аудіо дистрибуція»",
+     "got": "тов «оріон аудіо дистрибуція»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "38124779",
+     "got": "38124779",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA663510050000026004017723561",
+     "got": "UA663510050000026004017723561",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "92437.50",
+     "got": "92437.50",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "18487.50",
+     "got": "18487.50",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "110925.00",
+     "got": "110925.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "навушники бездротові оріон x2, чорні",
+     "got": "навушники бездротові оріон x2, чорні",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "57500.00",
+     "got": "57500.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "навушники бездротові оріон x2, білі",
+     "got": "навушники бездротові оріон x2, білі",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "28750.00",
+     "got": "28750.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "чохол-зарядка для оріон x2",
+     "got": "чохол-зарядка для оріон x2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "15",
+     "got": "15",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "412.50",
+     "got": "412.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "6187.50",
+     "got": "6187.50",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-01-jpeg.jpg",
+   "variant": "jpeg",
+   "source": "rahunok-01",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-10"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "оа-0917",
+     "got": "оа-0917",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-03",
+     "got": "2026-09-03",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-10",
+     "got": "2026-09-10",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «оріон аудіо дистрибуція»",
+     "got": "тов «оріон аудіо дистрибуція»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "38124779",
+     "got": "38124779",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA663510050000026004017723561",
+     "got": "UA663510050000026004017723561",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "92437.50",
+     "got": "92437.50",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "18487.50",
+     "got": "18487.50",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "110925.00",
+     "got": "110925.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "навушники бездротові оріон x2, чорні",
+     "got": "навушники бездротові оріон x2, чорні",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "57500.00",
+     "got": "57500.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "навушники бездротові оріон x2, білі",
+     "got": "навушники бездротові оріон x2, білі",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "28750.00",
+     "got": "28750.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "чохол-зарядка для оріон x2",
+     "got": "чохол-зарядка для оріон x2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "15",
+     "got": "15",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "412.50",
+     "got": "412.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "6187.50",
+     "got": "6187.50",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-01-faded.jpg",
+   "variant": "faded",
+   "source": "rahunok-01",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-10"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "оа-0917",
+     "got": "оа-0917",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-03",
+     "got": "2026-09-03",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-10",
+     "got": "2026-09-10",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «оріон аудіо дистрибуція»",
+     "got": "тов «оріон аудіо дистрибуція»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "38124779",
+     "got": "38124779",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA663510050000026004017723561",
+     "got": "UA663510050000026004017723561",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "92437.50",
+     "got": "92437.50",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "18487.50",
+     "got": "18487.50",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "110925.00",
+     "got": "110925.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "навушники бездротові оріон x2, чорні",
+     "got": "навушники бездротові оріон x2, чорні",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "57500.00",
+     "got": "57500.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "навушники бездротові оріон x2, білі",
+     "got": "навушники бездротові оріон x2, білі",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "28750.00",
+     "got": "28750.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "чохол-зарядка для оріон x2",
+     "got": "чохол-зарядка для оріон x2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "15",
+     "got": "15",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "412.50",
+     "got": "412.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "6187.50",
+     "got": "6187.50",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-01-photo.jpg",
+   "variant": "photo",
+   "source": "rahunok-01",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-10"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "оа-0917",
+     "got": "оа-0917",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-03",
+     "got": "2026-09-03",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-10",
+     "got": "2026-09-10",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «оріон аудіо дистрибуція»",
+     "got": "тов «оріон аудіо дистрибуція»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "38124779",
+     "got": "38124779",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA663510050000026004017723561",
+     "got": "UA663510050000026004017723561",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "92437.50",
+     "got": "92437.50",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "18487.50",
+     "got": "18487.50",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "110925.00",
+     "got": "110925.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "навушники бездротові оріон x2, чорні",
+     "got": "навушники бездротові оріон x2, чорні",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "57500.00",
+     "got": "57500.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "навушники бездротові оріон x2, білі",
+     "got": "навушники бездротові оріон x2, білі",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "28750.00",
+     "got": "28750.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "чохол-зарядка для оріон x2",
+     "got": "чохол-зарядка для оріон x2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "15",
+     "got": "15",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "412.50",
+     "got": "412.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "6187.50",
+     "got": "6187.50",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-01-crop.jpg",
+   "variant": "crop",
+   "source": "rahunok-01",
+   "expected_decision": "review",
+   "expected_checks": [
+    "missing_required"
+   ],
+   "decision": "review",
+   "reasons": [
+    "total: обовʼязкового поля немає в документі або на знімку"
+   ],
+   "rules": [
+    "missing_required"
+   ],
+   "warnings": [],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "оа-0917",
+     "got": "оа-0917",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-03",
+     "got": "2026-09-03",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «оріон аудіо дистрибуція»",
+     "got": "тов «оріон аудіо дистрибуція»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "38124779",
+     "got": "38124779",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA663510050000026004017723561",
+     "got": "UA663510050000026004017723561",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "навушники бездротові оріон x2, чорні",
+     "got": "навушники бездротові оріон x2, чорні",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "57500.00",
+     "got": "57500.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "навушники бездротові оріон x2, білі",
+     "got": "навушники бездротові оріон x2, білі",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "28750.00",
+     "got": "28750.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "чохол-зарядка для оріон x2",
+     "got": "чохол-зарядка для оріон x2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "15",
+     "got": "15",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "412.50",
+     "got": "412.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "6187.50",
+     "got": "6187.50",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "clean/rahunok-02.png",
+   "variant": "clean",
+   "source": "rahunok-02",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-12"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "58",
+     "got": "58",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-05",
+     "got": "2026-09-05",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-12",
+     "got": "2026-09-12",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "фоп коваленко ірина петрівна",
+     "got": "фоп коваленко ірина петрівна",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "3128704592",
+     "got": "3128704592",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA133220010000026007315204418",
+     "got": "UA133220010000026007315204418",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "12095.00",
+     "got": "12095.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "0.00",
+     "got": "0.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "12095.00",
+     "got": "12095.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "кабель usb-c — usb-c, 1 м",
+     "got": "кабель usb-c — usb-c, 1 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "5E+1",
+     "got": "5E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "89.00",
+     "got": "89.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "4450.00",
+     "got": "4450.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "кабель usb-c — usb-c, 2 м",
+     "got": "кабель usb-c — usb-c, 2 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "3E+1",
+     "got": "3E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "118.00",
+     "got": "118.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "3540.00",
+     "got": "3540.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "коробка картонна 30×20×10 см",
+     "got": "коробка картонна 30×20×10 см",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "2E+2",
+     "got": "2E+2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "14.60",
+     "got": "14.60",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "2920.00",
+     "got": "2920.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "пакет паперовий з логотипом",
+     "got": "пакет паперовий з логотипом",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "3E+2",
+     "got": "3E+2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "3.95",
+     "got": "3.95",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "1185.00",
+     "got": "1185.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "clean/rahunok-03.png",
+   "variant": "clean",
+   "source": "rahunok-03",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-15"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ан-2026/1184",
+     "got": "ан-2026/1184",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-08",
+     "got": "2026-09-08",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-15",
+     "got": "2026-09-15",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «альтаїр нетворкс»",
+     "got": "тов «альтаїр нетворкс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "42506386",
+     "got": "42506386",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA853253650000026001050318872",
+     "got": "UA853253650000026001050318872",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "104082.00",
+     "got": "104082.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "20816.40",
+     "got": "20816.40",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "124898.40",
+     "got": "124898.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "роутер альтаїр ax3, wi-fi 6",
+     "got": "роутер альтаїр ax3, wi-fi 6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "12",
+     "got": "12",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2450.00",
+     "got": "2450.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "29400.00",
+     "got": "29400.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "got": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "6",
+     "got": "6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "3790.00",
+     "got": "3790.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "22740.00",
+     "got": "22740.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "mesh-модуль альтаїр m2",
+     "got": "mesh-модуль альтаїр m2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "1980.00",
+     "got": "1980.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "15840.00",
+     "got": "15840.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "адаптер wi-fi usb альтаїр u1",
+     "got": "адаптер wi-fi usb альтаїр u1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "25",
+     "got": "25",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "465.00",
+     "got": "465.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "11625.00",
+     "got": "11625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.name",
+     "expected": "комутатор 8 портів альтаїр s8",
+     "got": "комутатор 8 портів альтаїр s8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.quantity",
+     "expected": "5",
+     "got": "5",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.price",
+     "expected": "1125.00",
+     "got": "1125.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.amount",
+     "expected": "5625.00",
+     "got": "5625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.name",
+     "expected": "патч-корд cat.6, 1 м",
+     "got": "патч-корд cat.6, 1 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.quantity",
+     "expected": "1E+2",
+     "got": "1E+2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.price",
+     "expected": "38.50",
+     "got": "38.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.amount",
+     "expected": "3850.00",
+     "got": "3850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.name",
+     "expected": "патч-корд cat.6, 3 м",
+     "got": "патч-корд cat.6, 3 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.quantity",
+     "expected": "6E+1",
+     "got": "6E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.price",
+     "expected": "61.20",
+     "got": "61.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.amount",
+     "expected": "3672.00",
+     "got": "3672.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.name",
+     "expected": "блок живлення 12 в 1,5 а",
+     "got": "блок живлення 12 в 1,5 а",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.price",
+     "expected": "147.00",
+     "got": "147.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.amount",
+     "expected": "2940.00",
+     "got": "2940.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.name",
+     "expected": "кріплення настінне для ax3",
+     "got": "кріплення настінне для ax3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.quantity",
+     "expected": "18",
+     "got": "18",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.price",
+     "expected": "96.40",
+     "got": "96.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.amount",
+     "expected": "1735.20",
+     "got": "1735.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.name",
+     "expected": "антена зовнішня 5 dbi",
+     "got": "антена зовнішня 5 dbi",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.quantity",
+     "expected": "16",
+     "got": "16",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.price",
+     "expected": "172.80",
+     "got": "172.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.amount",
+     "expected": "2764.80",
+     "got": "2764.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.name",
+     "expected": "мережевий фільтр 5 розеток",
+     "got": "мережевий фільтр 5 розеток",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.price",
+     "expected": "389.00",
+     "got": "389.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.amount",
+     "expected": "3890.00",
+     "got": "3890.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-03-blur.jpg",
+   "variant": "blur",
+   "source": "rahunok-03",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-15"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ан-2026/1184",
+     "got": "ан-2026/1184",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-08",
+     "got": "2026-09-08",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-15",
+     "got": "2026-09-15",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «альтаїр нетворкс»",
+     "got": "тов «альтаїр нетворкс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "42506386",
+     "got": "42506386",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA853253650000026001050318872",
+     "got": "UA853253650000026001050318872",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "104082.00",
+     "got": "104082.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "20816.40",
+     "got": "20816.40",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "124898.40",
+     "got": "124898.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "роутер альтаїр ax3, wi-fi 6",
+     "got": "роутер альтаїр ax3, wi-fi 6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "12",
+     "got": "12",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2450.00",
+     "got": "2450.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "29400.00",
+     "got": "29400.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "got": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "6",
+     "got": "6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "3790.00",
+     "got": "3790.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "22740.00",
+     "got": "22740.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "mesh-модуль альтаїр m2",
+     "got": "mesh-модуль альтаїр m2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "1980.00",
+     "got": "1980.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "15840.00",
+     "got": "15840.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "адаптер wi-fi usb альтаїр u1",
+     "got": "адаптер wi-fi usb альтаїр u1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "25",
+     "got": "25",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "465.00",
+     "got": "465.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "11625.00",
+     "got": "11625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.name",
+     "expected": "комутатор 8 портів альтаїр s8",
+     "got": "комутатор 8 портів альтаїр s8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.quantity",
+     "expected": "5",
+     "got": "5",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.price",
+     "expected": "1125.00",
+     "got": "1125.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.amount",
+     "expected": "5625.00",
+     "got": "5625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.name",
+     "expected": "патч-корд cat.6, 1 м",
+     "got": "патч-корд cat.6, 1 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.quantity",
+     "expected": "1E+2",
+     "got": "1E+2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.price",
+     "expected": "38.50",
+     "got": "38.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.amount",
+     "expected": "3850.00",
+     "got": "3850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.name",
+     "expected": "патч-корд cat.6, 3 м",
+     "got": "патч-корд cat.6, 3 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.quantity",
+     "expected": "6E+1",
+     "got": "6E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.price",
+     "expected": "61.20",
+     "got": "61.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.amount",
+     "expected": "3672.00",
+     "got": "3672.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.name",
+     "expected": "блок живлення 12 в 1,5 а",
+     "got": "блок живлення 12 в 1,5 а",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.price",
+     "expected": "147.00",
+     "got": "147.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.amount",
+     "expected": "2940.00",
+     "got": "2940.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.name",
+     "expected": "кріплення настінне для ax3",
+     "got": "кріплення настінне для ax3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.quantity",
+     "expected": "18",
+     "got": "18",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.price",
+     "expected": "96.40",
+     "got": "96.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.amount",
+     "expected": "1735.20",
+     "got": "1735.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.name",
+     "expected": "антена зовнішня 5 dbi",
+     "got": "антена зовнішня 5 dbi",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.quantity",
+     "expected": "16",
+     "got": "16",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.price",
+     "expected": "172.80",
+     "got": "172.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.amount",
+     "expected": "2764.80",
+     "got": "2764.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.name",
+     "expected": "мережевий фільтр 5 розеток",
+     "got": "мережевий фільтр 5 розеток",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.price",
+     "expected": "389.00",
+     "got": "389.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.amount",
+     "expected": "3890.00",
+     "got": "3890.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-03-lowres.jpg",
+   "variant": "lowres",
+   "source": "rahunok-03",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-15"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ан-2026/1184",
+     "got": "ан-2026/1184",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-08",
+     "got": "2026-09-08",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-15",
+     "got": "2026-09-15",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «альтаїр нетворкс»",
+     "got": "тов «альтаїр нетворкс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "42506386",
+     "got": "42506386",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA853253650000026001050318872",
+     "got": "UA853253650000026001050318872",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "104082.00",
+     "got": "104082.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "20816.40",
+     "got": "20816.40",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "124898.40",
+     "got": "124898.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "роутер альтаїр ax3, wi-fi 6",
+     "got": "роутер альтаїр ax3, wi-fi 6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "12",
+     "got": "12",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2450.00",
+     "got": "2450.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "29400.00",
+     "got": "29400.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "got": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "6",
+     "got": "6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "3790.00",
+     "got": "3790.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "22740.00",
+     "got": "22740.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "mesh-модуль альтаїр m2",
+     "got": "mesh-модуль альтаїр m2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "1980.00",
+     "got": "1980.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "15840.00",
+     "got": "15840.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "адаптер wi-fi usb альтаїр u1",
+     "got": "адаптер wi-fi usb альтаїр u1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "25",
+     "got": "25",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "465.00",
+     "got": "465.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "11625.00",
+     "got": "11625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.name",
+     "expected": "комутатор 8 портів альтаїр s8",
+     "got": "комутатор 8 портів альтаїр s8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.quantity",
+     "expected": "5",
+     "got": "5",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.price",
+     "expected": "1125.00",
+     "got": "1125.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.amount",
+     "expected": "5625.00",
+     "got": "5625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.name",
+     "expected": "патч-корд cat.6, 1 м",
+     "got": "патч-корд cat.6, 1 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.quantity",
+     "expected": "1E+2",
+     "got": "1E+2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.price",
+     "expected": "38.50",
+     "got": "38.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.amount",
+     "expected": "3850.00",
+     "got": "3850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.name",
+     "expected": "патч-корд cat.6, 3 м",
+     "got": "патч-корд cat.6, 3 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.quantity",
+     "expected": "6E+1",
+     "got": "6E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.price",
+     "expected": "61.20",
+     "got": "61.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.amount",
+     "expected": "3672.00",
+     "got": "3672.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.name",
+     "expected": "блок живлення 12 в 1,5 а",
+     "got": "блок живлення 12 в 1,5 а",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.price",
+     "expected": "147.00",
+     "got": "147.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.amount",
+     "expected": "2940.00",
+     "got": "2940.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.name",
+     "expected": "кріплення настінне для ax3",
+     "got": "кріплення настінне для ax3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.quantity",
+     "expected": "18",
+     "got": "18",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.price",
+     "expected": "96.40",
+     "got": "96.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.amount",
+     "expected": "1735.20",
+     "got": "1735.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.name",
+     "expected": "антена зовнішня 5 dbi",
+     "got": "антена зовнішня 5 dbi",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.quantity",
+     "expected": "16",
+     "got": "16",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.price",
+     "expected": "172.80",
+     "got": "172.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.amount",
+     "expected": "2764.80",
+     "got": "2764.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.name",
+     "expected": "мережевий фільтр 5 розеток",
+     "got": "мережевий фільтр 5 розеток",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.price",
+     "expected": "389.00",
+     "got": "389.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.amount",
+     "expected": "3890.00",
+     "got": "3890.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-03-jpeg.jpg",
+   "variant": "jpeg",
+   "source": "rahunok-03",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-15"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ан-2026/1184",
+     "got": "ан-2026/1184",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-08",
+     "got": "2026-09-08",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-15",
+     "got": "2026-09-15",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «альтаїр нетворкс»",
+     "got": "тов «альтаїр нетворкс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "42506386",
+     "got": "42506386",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA853253650000026001050318872",
+     "got": "UA853253650000026001050318872",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "104082.00",
+     "got": "104082.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "20816.40",
+     "got": "20816.40",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "124898.40",
+     "got": "124898.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "роутер альтаїр ax3, wi-fi 6",
+     "got": "роутер альтаїр ax3, wi-fi 6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "12",
+     "got": "12",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2450.00",
+     "got": "2450.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "29400.00",
+     "got": "29400.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "got": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "6",
+     "got": "6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "3790.00",
+     "got": "3790.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "22740.00",
+     "got": "22740.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "mesh-модуль альтаїр m2",
+     "got": "mesh-модуль альтаїр m2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "1980.00",
+     "got": "1980.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "15840.00",
+     "got": "15840.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "адаптер wi-fi usb альтаїр u1",
+     "got": "адаптер wi-fi usb альтаїр u1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "25",
+     "got": "25",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "465.00",
+     "got": "465.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "11625.00",
+     "got": "11625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.name",
+     "expected": "комутатор 8 портів альтаїр s8",
+     "got": "комутатор 8 портів альтаїр s8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.quantity",
+     "expected": "5",
+     "got": "5",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.price",
+     "expected": "1125.00",
+     "got": "1125.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.amount",
+     "expected": "5625.00",
+     "got": "5625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.name",
+     "expected": "патч-корд cat.6, 1 м",
+     "got": "патч-корд cat.6, 1 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.quantity",
+     "expected": "1E+2",
+     "got": "1E+2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.price",
+     "expected": "38.50",
+     "got": "38.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.amount",
+     "expected": "3850.00",
+     "got": "3850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.name",
+     "expected": "патч-корд cat.6, 3 м",
+     "got": "патч-корд cat.6, 3 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.quantity",
+     "expected": "6E+1",
+     "got": "6E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.price",
+     "expected": "61.20",
+     "got": "61.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.amount",
+     "expected": "3672.00",
+     "got": "3672.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.name",
+     "expected": "блок живлення 12 в 1,5 а",
+     "got": "блок живлення 12 в 1,5 а",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.price",
+     "expected": "147.00",
+     "got": "147.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.amount",
+     "expected": "2940.00",
+     "got": "2940.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.name",
+     "expected": "кріплення настінне для ax3",
+     "got": "кріплення настінне для ax3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.quantity",
+     "expected": "18",
+     "got": "18",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.price",
+     "expected": "96.40",
+     "got": "96.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.amount",
+     "expected": "1735.20",
+     "got": "1735.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.name",
+     "expected": "антена зовнішня 5 dbi",
+     "got": "антена зовнішня 5 dbi",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.quantity",
+     "expected": "16",
+     "got": "16",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.price",
+     "expected": "172.80",
+     "got": "172.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.amount",
+     "expected": "2764.80",
+     "got": "2764.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.name",
+     "expected": "мережевий фільтр 5 розеток",
+     "got": "мережевий фільтр 5 розеток",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.price",
+     "expected": "389.00",
+     "got": "389.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.amount",
+     "expected": "3890.00",
+     "got": "3890.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-03-faded.jpg",
+   "variant": "faded",
+   "source": "rahunok-03",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-15"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ан-2026/1184",
+     "got": "ан-2026/1184",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-08",
+     "got": "2026-09-08",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-15",
+     "got": "2026-09-15",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «альтаїр нетворкс»",
+     "got": "тов «альтаїр нетворкс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "42506386",
+     "got": "42506386",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA853253650000026001050318872",
+     "got": "UA853253650000026001050318872",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "104082.00",
+     "got": "104082.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "20816.40",
+     "got": "20816.40",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "124898.40",
+     "got": "124898.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "роутер альтаїр ax3, wi-fi 6",
+     "got": "роутер альтаїр ax3, wi-fi 6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "12",
+     "got": "12",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2450.00",
+     "got": "2450.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "29400.00",
+     "got": "29400.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "got": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "6",
+     "got": "6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "3790.00",
+     "got": "3790.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "22740.00",
+     "got": "22740.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "mesh-модуль альтаїр m2",
+     "got": "mesh-модуль альтаїр m2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "1980.00",
+     "got": "1980.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "15840.00",
+     "got": "15840.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "адаптер wi-fi usb альтаїр u1",
+     "got": "адаптер wi-fi usb альтаїр u1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "25",
+     "got": "25",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "465.00",
+     "got": "465.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "11625.00",
+     "got": "11625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.name",
+     "expected": "комутатор 8 портів альтаїр s8",
+     "got": "комутатор 8 портів альтаїр s8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.quantity",
+     "expected": "5",
+     "got": "5",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.price",
+     "expected": "1125.00",
+     "got": "1125.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.amount",
+     "expected": "5625.00",
+     "got": "5625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.name",
+     "expected": "патч-корд cat.6, 1 м",
+     "got": "патч-корд cat.6, 1 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.quantity",
+     "expected": "1E+2",
+     "got": "1E+2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.price",
+     "expected": "38.50",
+     "got": "38.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.amount",
+     "expected": "3850.00",
+     "got": "3850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.name",
+     "expected": "патч-корд cat.6, 3 м",
+     "got": "патч-корд cat.6, 3 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.quantity",
+     "expected": "6E+1",
+     "got": "6E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.price",
+     "expected": "61.20",
+     "got": "61.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.amount",
+     "expected": "3672.00",
+     "got": "3672.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.name",
+     "expected": "блок живлення 12 в 1,5 а",
+     "got": "блок живлення 12 в 1,5 а",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.price",
+     "expected": "147.00",
+     "got": "147.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.amount",
+     "expected": "2940.00",
+     "got": "2940.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.name",
+     "expected": "кріплення настінне для ax3",
+     "got": "кріплення настінне для ax3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.quantity",
+     "expected": "18",
+     "got": "18",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.price",
+     "expected": "96.40",
+     "got": "96.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.amount",
+     "expected": "1735.20",
+     "got": "1735.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.name",
+     "expected": "антена зовнішня 5 dbi",
+     "got": "антена зовнішня 5 dbi",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.quantity",
+     "expected": "16",
+     "got": "16",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.price",
+     "expected": "172.80",
+     "got": "172.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.amount",
+     "expected": "2764.80",
+     "got": "2764.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.name",
+     "expected": "мережевий фільтр 5 розеток",
+     "got": "мережевий фільтр 5 розеток",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.price",
+     "expected": "389.00",
+     "got": "389.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.amount",
+     "expected": "3890.00",
+     "got": "3890.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-03-photo.jpg",
+   "variant": "photo",
+   "source": "rahunok-03",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-15"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ан-2026/1184",
+     "got": "ан-2026/1184",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-08",
+     "got": "2026-09-08",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-15",
+     "got": "2026-09-15",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «альтаїр нетворкс»",
+     "got": "тов «альтаїр нетворкс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "42506386",
+     "got": "42506386",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA853253650000026001050318872",
+     "got": "UA853253650000026001050318872",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "104082.00",
+     "got": "104082.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "20816.40",
+     "got": "20816.40",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "124898.40",
+     "got": "124898.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "роутер альтаїр ax3, wi-fi 6",
+     "got": "роутер альтаїр ax3, wi-fi 6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "12",
+     "got": "12",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2450.00",
+     "got": "2450.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "29400.00",
+     "got": "29400.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "got": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "6",
+     "got": "6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "3790.00",
+     "got": "3790.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "22740.00",
+     "got": "22740.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "mesh-модуль альтаїр m2",
+     "got": "mesh-модуль альтаїр m2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "1980.00",
+     "got": "1980.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "15840.00",
+     "got": "15840.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "адаптер wi-fi usb альтаїр u1",
+     "got": "адаптер wi-fi usb альтаїр u1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "25",
+     "got": "25",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "465.00",
+     "got": "465.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "11625.00",
+     "got": "11625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.name",
+     "expected": "комутатор 8 портів альтаїр s8",
+     "got": "комутатор 8 портів альтаїр s8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.quantity",
+     "expected": "5",
+     "got": "5",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.price",
+     "expected": "1125.00",
+     "got": "1125.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.amount",
+     "expected": "5625.00",
+     "got": "5625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.name",
+     "expected": "патч-корд cat.6, 1 м",
+     "got": "патч-корд cat.6, 1 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.quantity",
+     "expected": "1E+2",
+     "got": "1E+2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.price",
+     "expected": "38.50",
+     "got": "38.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.amount",
+     "expected": "3850.00",
+     "got": "3850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.name",
+     "expected": "патч-корд cat.6, 3 м",
+     "got": "патч-корд cat.6, 3 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.quantity",
+     "expected": "6E+1",
+     "got": "6E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.price",
+     "expected": "61.20",
+     "got": "61.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.amount",
+     "expected": "3672.00",
+     "got": "3672.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.name",
+     "expected": "блок живлення 12 в 1,5 а",
+     "got": "блок живлення 12 в 1,5 а",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.price",
+     "expected": "147.00",
+     "got": "147.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.amount",
+     "expected": "2940.00",
+     "got": "2940.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.name",
+     "expected": "кріплення настінне для ax3",
+     "got": "кріплення настінне для ax3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.quantity",
+     "expected": "18",
+     "got": "18",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.price",
+     "expected": "96.40",
+     "got": "96.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.amount",
+     "expected": "1735.20",
+     "got": "1735.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.name",
+     "expected": "антена зовнішня 5 dbi",
+     "got": "антена зовнішня 5 dbi",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.quantity",
+     "expected": "16",
+     "got": "16",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.price",
+     "expected": "172.80",
+     "got": "172.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.amount",
+     "expected": "2764.80",
+     "got": "2764.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.name",
+     "expected": "мережевий фільтр 5 розеток",
+     "got": "мережевий фільтр 5 розеток",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.price",
+     "expected": "389.00",
+     "got": "389.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.amount",
+     "expected": "3890.00",
+     "got": "3890.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-03-crop.jpg",
+   "variant": "crop",
+   "source": "rahunok-03",
+   "expected_decision": "review",
+   "expected_checks": [
+    "missing_required"
+   ],
+   "decision": "review",
+   "reasons": [
+    "total: обовʼязкового поля немає в документі або на знімку"
+   ],
+   "rules": [
+    "missing_required"
+   ],
+   "warnings": [],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ан-2026/1184",
+     "got": "ан-2026/1184",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-08",
+     "got": "2026-09-08",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «альтаїр нетворкс»",
+     "got": "тов «альтаїр нетворкс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "42506386",
+     "got": "42506386",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA853253650000026001050318872",
+     "got": "UA853253650000026001050318872",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "роутер альтаїр ax3, wi-fi 6",
+     "got": "роутер альтаїр ax3, wi-fi 6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "12",
+     "got": "12",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2450.00",
+     "got": "2450.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "29400.00",
+     "got": "29400.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "got": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "6",
+     "got": "6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "3790.00",
+     "got": "3790.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "22740.00",
+     "got": "22740.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "mesh-модуль альтаїр m2",
+     "got": "mesh-модуль альтаїр m2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "1980.00",
+     "got": "1980.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "15840.00",
+     "got": "15840.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "адаптер wi-fi usb альтаїр u1",
+     "got": "адаптер wi-fi usb альтаїр u1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "25",
+     "got": "25",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "465.00",
+     "got": "465.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "11625.00",
+     "got": "11625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.name",
+     "expected": "комутатор 8 портів альтаїр s8",
+     "got": "комутатор 8 портів альтаїр s8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.quantity",
+     "expected": "5",
+     "got": "5",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.price",
+     "expected": "1125.00",
+     "got": "1125.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.4.amount",
+     "expected": "5625.00",
+     "got": "5625.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.name",
+     "expected": "патч-корд cat.6, 1 м",
+     "got": "патч-корд cat.6, 1 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.quantity",
+     "expected": "1E+2",
+     "got": "1E+2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.price",
+     "expected": "38.50",
+     "got": "38.50",
+     "mark": "ok"
+    },
+    {
+     "field": "items.5.amount",
+     "expected": "3850.00",
+     "got": "3850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.name",
+     "expected": "патч-корд cat.6, 3 м",
+     "got": "патч-корд cat.6, 3 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.quantity",
+     "expected": "6E+1",
+     "got": "6E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.price",
+     "expected": "61.20",
+     "got": "61.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.6.amount",
+     "expected": "3672.00",
+     "got": "3672.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.name",
+     "expected": "блок живлення 12 в 1,5 а",
+     "got": "блок живлення 12 в 1,5 а",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.price",
+     "expected": "147.00",
+     "got": "147.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.7.amount",
+     "expected": "2940.00",
+     "got": "2940.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.name",
+     "expected": "кріплення настінне для ax3",
+     "got": "кріплення настінне для ax3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.quantity",
+     "expected": "18",
+     "got": "18",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.price",
+     "expected": "96.40",
+     "got": "96.40",
+     "mark": "ok"
+    },
+    {
+     "field": "items.8.amount",
+     "expected": "1735.20",
+     "got": "1735.20",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.name",
+     "expected": "антена зовнішня 5 dbi",
+     "got": "антена зовнішня 5 dbi",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.quantity",
+     "expected": "16",
+     "got": "16",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.price",
+     "expected": "172.80",
+     "got": "172.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.9.amount",
+     "expected": "2764.80",
+     "got": "2764.80",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.name",
+     "expected": "мережевий фільтр 5 розеток",
+     "got": "мережевий фільтр 5 розеток",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.price",
+     "expected": "389.00",
+     "got": "389.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.10.amount",
+     "expected": "3890.00",
+     "got": "3890.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "clean/rahunok-04.png",
+   "variant": "clean",
+   "source": "rahunok-04",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено"
+   ],
+   "rules": [],
+   "warnings": [],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "вд-000731",
+     "got": "вд-000731",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-10",
+     "got": "2026-09-10",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «вега девайс»",
+     "got": "тов «вега девайс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "41088343",
+     "got": "41088343",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA033282090000026009000451267",
+     "got": "UA033282090000026009000451267",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "126050.00",
+     "got": "126050.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "25210.00",
+     "got": "25210.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "151260.00",
+     "got": "151260.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "смарт-годинник вега s, 42 мм, чорний",
+     "got": "смарт-годинник вега s, 42 мм, чорний",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "15",
+     "got": "15",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "4125.00",
+     "got": "4125.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "61875.00",
+     "got": "61875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "смарт-годинник вега s, 46 мм, сріблястий",
+     "got": "смарт-годинник вега s, 46 мм, сріблястий",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "4540.00",
+     "got": "4540.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "45400.00",
+     "got": "45400.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "ремінець силіконовий вега s",
+     "got": "ремінець силіконовий вега s",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "4E+1",
+     "got": "4E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "310.00",
+     "got": "310.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "12400.00",
+     "got": "12400.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "зарядний кабель магнітний вега",
+     "got": "зарядний кабель магнітний вега",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "25",
+     "got": "25",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "255.00",
+     "got": "255.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "6375.00",
+     "got": "6375.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "clean/rahunok-05.png",
+   "variant": "clean",
+   "source": "rahunok-05",
+   "expected_decision": "review",
+   "expected_checks": [
+    "arithmetic_line"
+   ],
+   "decision": "review",
+   "reasons": [
+    "items.1.amount: рядок 2: 3 × 4250.00 = 12750.00, а в документі 12570.00"
+   ],
+   "rules": [
+    "arithmetic_line"
+   ],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ср-392",
+     "got": "ср-392",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-11",
+     "got": "2026-09-11",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-18",
+     "got": "2026-09-18",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «сіріус роботікс»",
+     "got": "тов «сіріус роботікс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "45312760",
+     "got": "45312760",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA423052990000026008812004315",
+     "got": "UA423052990000026008812004315",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "86030.00",
+     "got": "86030.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "17206.00",
+     "got": "17206.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "103236.00",
+     "got": "103236.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "робот-пилосос сіріус r10",
+     "got": "робот-пилосос сіріус r10",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "7850.00",
+     "got": "7850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "62800.00",
+     "got": "62800.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "станція самоочищення сіріус d1",
+     "got": "станція самоочищення сіріус d1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "3",
+     "got": "3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "4250.00",
+     "got": "4250.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "12570.00",
+     "got": "12570.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "набір фільтрів hepa для r10 (3 шт.)",
+     "got": "набір фільтрів hepa для r10 (3 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "385.00",
+     "got": "385.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "7700.00",
+     "got": "7700.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "щітка бокова для r10 (2 шт.)",
+     "got": "щітка бокова для r10 (2 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "148.00",
+     "got": "148.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "2960.00",
+     "got": "2960.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-05-blur.jpg",
+   "variant": "blur",
+   "source": "rahunok-05",
+   "expected_decision": "review",
+   "expected_checks": [
+    "arithmetic_line"
+   ],
+   "decision": "review",
+   "reasons": [
+    "items.1.amount: рядок 2: 3 × 4250.00 = 12750.00, а в документі 12570.00"
+   ],
+   "rules": [
+    "arithmetic_line"
+   ],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ср-392",
+     "got": "ср-392",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-11",
+     "got": "2026-09-11",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-18",
+     "got": "2026-09-18",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «сіріус роботікс»",
+     "got": "тов «сіріус роботікс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "45312760",
+     "got": "45312760",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA423052990000026008812004315",
+     "got": "UA423052990000026008812004315",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "86030.00",
+     "got": "86030.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "17206.00",
+     "got": "17206.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "103236.00",
+     "got": "103236.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "робот-пилосос сіріус r10",
+     "got": "робот-пилосос сіріус r10",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "7850.00",
+     "got": "7850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "62800.00",
+     "got": "62800.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "станція самоочищення сіріус d1",
+     "got": "станція самоочищення сіріус d1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "3",
+     "got": "3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "4250.00",
+     "got": "4250.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "12570.00",
+     "got": "12570.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "набір фільтрів hepa для r10 (3 шт.)",
+     "got": "набір фільтрів hepa для r10 (3 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "385.00",
+     "got": "385.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "7700.00",
+     "got": "7700.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "щітка бокова для r10 (2 шт.)",
+     "got": "щітка бокова для r10 (2 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "148.00",
+     "got": "148.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "2960.00",
+     "got": "2960.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-05-lowres.jpg",
+   "variant": "lowres",
+   "source": "rahunok-05",
+   "expected_decision": "review",
+   "expected_checks": [
+    "arithmetic_line"
+   ],
+   "decision": "review",
+   "reasons": [
+    "items.1.amount: рядок 2: 3 × 4250.00 = 12750.00, а в документі 12570.00"
+   ],
+   "rules": [
+    "arithmetic_line"
+   ],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ср-392",
+     "got": "ср-392",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-11",
+     "got": "2026-09-11",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-18",
+     "got": "2026-09-18",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «сіріус роботікс»",
+     "got": "тов «сіріус роботікс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "45312760",
+     "got": "45312760",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA423052990000026008812004315",
+     "got": "UA423052990000026008812004315",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "86030.00",
+     "got": "86030.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "17206.00",
+     "got": "17206.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "103236.00",
+     "got": "103236.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "робот-пилосос сіріус r10",
+     "got": "робот-пилосос сіріус r10",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "7850.00",
+     "got": "7850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "62800.00",
+     "got": "62800.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "станція самоочищення сіріус d1",
+     "got": "станція самоочищення сіріус d1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "3",
+     "got": "3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "4250.00",
+     "got": "4250.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "12570.00",
+     "got": "12570.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "набір фільтрів hepa для r10 (3 шт.)",
+     "got": "набір фільтрів hepa для r10 (3 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "385.00",
+     "got": "385.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "7700.00",
+     "got": "7700.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "щітка бокова для r10 (2 шт.)",
+     "got": "щітка бокова для r10 (2 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "148.00",
+     "got": "148.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "2960.00",
+     "got": "2960.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-05-jpeg.jpg",
+   "variant": "jpeg",
+   "source": "rahunok-05",
+   "expected_decision": "review",
+   "expected_checks": [
+    "arithmetic_line"
+   ],
+   "decision": "review",
+   "reasons": [
+    "items.1.amount: рядок 2: 3 × 4250.00 = 12750.00, а в документі 12570.00"
+   ],
+   "rules": [
+    "arithmetic_line"
+   ],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ср-392",
+     "got": "ср-392",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-11",
+     "got": "2026-09-11",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-18",
+     "got": "2026-09-18",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «сіріус роботікс»",
+     "got": "тов «сіріус роботікс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "45312760",
+     "got": "45312760",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA423052990000026008812004315",
+     "got": "UA423052990000026008812004315",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "86030.00",
+     "got": "86030.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "17206.00",
+     "got": "17206.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "103236.00",
+     "got": "103236.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "робот-пилосос сіріус r10",
+     "got": "робот-пилосос сіріус r10",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "7850.00",
+     "got": "7850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "62800.00",
+     "got": "62800.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "станція самоочищення сіріус d1",
+     "got": "станція самоочищення сіріус d1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "3",
+     "got": "3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "4250.00",
+     "got": "4250.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "12570.00",
+     "got": "12570.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "набір фільтрів hepa для r10 (3 шт.)",
+     "got": "набір фільтрів hepa для r10 (3 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "385.00",
+     "got": "385.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "7700.00",
+     "got": "7700.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "щітка бокова для r10 (2 шт.)",
+     "got": "щітка бокова для r10 (2 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "148.00",
+     "got": "148.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "2960.00",
+     "got": "2960.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-05-faded.jpg",
+   "variant": "faded",
+   "source": "rahunok-05",
+   "expected_decision": "review",
+   "expected_checks": [
+    "arithmetic_line"
+   ],
+   "decision": "review",
+   "reasons": [
+    "items.1.amount: рядок 2: 3 × 4250.00 = 12750.00, а в документі 12570.00"
+   ],
+   "rules": [
+    "arithmetic_line"
+   ],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ср-392",
+     "got": "ср-392",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-11",
+     "got": "2026-09-11",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-18",
+     "got": "2026-09-18",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «сіріус роботікс»",
+     "got": "тов «сіріус роботікс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "45312760",
+     "got": "45312760",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA423052990000026008812004315",
+     "got": "UA423052990000026008812004315",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "86030.00",
+     "got": "86030.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "17206.00",
+     "got": "17206.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "103236.00",
+     "got": "103236.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "робот-пилосос сіріус r10",
+     "got": "робот-пилосос сіріус r10",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "7850.00",
+     "got": "7850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "62800.00",
+     "got": "62800.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "станція самоочищення сіріус d1",
+     "got": "станція самоочищення сіріус d1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "3",
+     "got": "3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "4250.00",
+     "got": "4250.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "12570.00",
+     "got": "12570.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "набір фільтрів hepa для r10 (3 шт.)",
+     "got": "набір фільтрів hepa для r10 (3 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "385.00",
+     "got": "385.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "7700.00",
+     "got": "7700.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "щітка бокова для r10 (2 шт.)",
+     "got": "щітка бокова для r10 (2 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "148.00",
+     "got": "148.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "2960.00",
+     "got": "2960.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-05-photo.jpg",
+   "variant": "photo",
+   "source": "rahunok-05",
+   "expected_decision": "review",
+   "expected_checks": [
+    "arithmetic_line"
+   ],
+   "decision": "review",
+   "reasons": [
+    "items.1.amount: рядок 2: 3 × 4250.00 = 12750.00, а в документі 12570.00"
+   ],
+   "rules": [
+    "arithmetic_line"
+   ],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ср-392",
+     "got": "ср-392",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-11",
+     "got": "2026-09-11",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-18",
+     "got": "2026-09-18",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «сіріус роботікс»",
+     "got": "тов «сіріус роботікс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "45312760",
+     "got": "45312760",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA423052990000026008812004315",
+     "got": "UA423052990000026008812004315",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "86030.00",
+     "got": "86030.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "17206.00",
+     "got": "17206.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "103236.00",
+     "got": "103236.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "робот-пилосос сіріус r10",
+     "got": "робот-пилосос сіріус r10",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "7850.00",
+     "got": "7850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "62800.00",
+     "got": "62800.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "станція самоочищення сіріус d1",
+     "got": "станція самоочищення сіріус d1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "3",
+     "got": "3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "4250.00",
+     "got": "4250.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "12570.00",
+     "got": "12570.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "набір фільтрів hepa для r10 (3 шт.)",
+     "got": "набір фільтрів hepa для r10 (3 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "385.00",
+     "got": "385.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "7700.00",
+     "got": "7700.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "щітка бокова для r10 (2 шт.)",
+     "got": "щітка бокова для r10 (2 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "148.00",
+     "got": "148.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "2960.00",
+     "got": "2960.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "degraded/rahunok-05-crop.jpg",
+   "variant": "crop",
+   "source": "rahunok-05",
+   "expected_decision": "review",
+   "expected_checks": [
+    "arithmetic_line",
+    "missing_required"
+   ],
+   "decision": "review",
+   "reasons": [
+    "total: обовʼязкового поля немає в документі або на знімку",
+    "items.1.amount: рядок 2: 3 × 4250.00 = 12750.00, а в документі 12570.00"
+   ],
+   "rules": [
+    "arithmetic_line",
+    "missing_required"
+   ],
+   "warnings": [],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ср-392",
+     "got": "ср-392",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-11",
+     "got": "2026-09-11",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «сіріус роботікс»",
+     "got": "тов «сіріус роботікс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "45312760",
+     "got": "45312760",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA423052990000026008812004315",
+     "got": "UA423052990000026008812004315",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "робот-пилосос сіріус r10",
+     "got": "робот-пилосос сіріус r10",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "7850.00",
+     "got": "7850.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "62800.00",
+     "got": "62800.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "станція самоочищення сіріус d1",
+     "got": "станція самоочищення сіріус d1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "3",
+     "got": "3",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "4250.00",
+     "got": "4250.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "12570.00",
+     "got": "12570.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "набір фільтрів hepa для r10 (3 шт.)",
+     "got": "набір фільтрів hepa для r10 (3 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "385.00",
+     "got": "385.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "7700.00",
+     "got": "7700.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "щітка бокова для r10 (2 шт.)",
+     "got": "щітка бокова для r10 (2 шт.)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "уп",
+     "got": "уп",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "148.00",
+     "got": "148.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "2960.00",
+     "got": "2960.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "clean/rahunok-06.png",
+   "variant": "clean",
+   "source": "rahunok-06",
+   "expected_decision": "review",
+   "expected_checks": [
+    "iban_checksum",
+    "iban_registry"
+   ],
+   "decision": "review",
+   "reasons": [
+    "supplier.iban: контрольне число IBAN не сходиться (mod 97 ≠ 1) — схоже на помилку в цифрах",
+    "supplier.iban: IBAN не збігається з довідником (UA663510050000026004017723561) — можлива підміна реквізитів; звірте з постачальником НЕ за контактами з цього рахунку"
+   ],
+   "rules": [
+    "iban_checksum",
+    "iban_registry"
+   ],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "оа-0962",
+     "got": "оа-0962",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-15",
+     "got": "2026-09-15",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-22",
+     "got": "2026-09-22",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «оріон аудіо дистрибуція»",
+     "got": "тов «оріон аудіо дистрибуція»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "38124779",
+     "got": "38124779",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA663510050000206004017723561",
+     "got": "UA663510050000206004017723561",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "40080.00",
+     "got": "40080.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "8016.00",
+     "got": "8016.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "48096.00",
+     "got": "48096.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "навушники бездротові оріон x2, чорні",
+     "got": "навушники бездротові оріон x2, чорні",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "12",
+     "got": "12",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2875.00",
+     "got": "2875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "34500.00",
+     "got": "34500.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "амбушури змінні оріон x2 (пара)",
+     "got": "амбушури змінні оріон x2 (пара)",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "3E+1",
+     "got": "3E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "186.00",
+     "got": "186.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "5580.00",
+     "got": "5580.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "clean/rahunok-07.png",
+   "variant": "clean",
+   "source": "rahunok-07",
+   "expected_decision": "review",
+   "expected_checks": [
+    "buyer"
+   ],
+   "decision": "review",
+   "reasons": [
+    "buyer.code: рахунок виставлено іншому покупцеві (код 43881695, а наш — 44172914)"
+   ],
+   "rules": [
+    "buyer"
+   ],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "ан-2026/1239",
+     "got": "ан-2026/1239",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-16",
+     "got": "2026-09-16",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-23",
+     "got": "2026-09-23",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «альтаїр нетворкс»",
+     "got": "тов «альтаїр нетворкс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "42506386",
+     "got": "42506386",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA853253650000026001050318872",
+     "got": "UA853253650000026001050318872",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «полярна техніка»",
+     "got": "тов «полярна техніка»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "43881695",
+     "got": "43881695",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "97260.00",
+     "got": "97260.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "19452.00",
+     "got": "19452.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "116712.00",
+     "got": "116712.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "роутер альтаїр ax3, wi-fi 6",
+     "got": "роутер альтаїр ax3, wi-fi 6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "3E+1",
+     "got": "3E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2450.00",
+     "got": "2450.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "73500.00",
+     "got": "73500.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "mesh-модуль альтаїр m2",
+     "got": "mesh-модуль альтаїр m2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "12",
+     "got": "12",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "1980.00",
+     "got": "1980.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "23760.00",
+     "got": "23760.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "clean/rahunok-08.png",
+   "variant": "clean",
+   "source": "rahunok-08",
+   "expected_decision": "review",
+   "expected_checks": [
+    "iban_registry"
+   ],
+   "decision": "review",
+   "reasons": [
+    "supplier.iban: IBAN не збігається з довідником (UA033282090000026009000451267) — можлива підміна реквізитів; звірте з постачальником НЕ за контактами з цього рахунку"
+   ],
+   "rules": [
+    "iban_registry"
+   ],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "вд-000768",
+     "got": "вд-000768",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-18",
+     "got": "2026-09-18",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-21",
+     "got": "2026-09-21",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «вега девайс»",
+     "got": "тов «вега девайс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "41088343",
+     "got": "41088343",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA703808050000026200904417330",
+     "got": "UA703808050000026200904417330",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "91800.00",
+     "got": "91800.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "18360.00",
+     "got": "18360.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "110160.00",
+     "got": "110160.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "смарт-годинник вега s, 42 мм, чорний",
+     "got": "смарт-годинник вега s, 42 мм, чорний",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "2E+1",
+     "got": "2E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "4125.00",
+     "got": "4125.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "82500.00",
+     "got": "82500.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "ремінець силіконовий вега s",
+     "got": "ремінець силіконовий вега s",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "3E+1",
+     "got": "3E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "310.00",
+     "got": "310.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "9300.00",
+     "got": "9300.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "clean/nakladna-09.png",
+   "variant": "clean",
+   "source": "nakladna-09",
+   "expected_decision": "reject",
+   "expected_checks": [
+    "document_type"
+   ],
+   "decision": "reject",
+   "reasons": [
+    "це не рахунок на оплату, а «видаткова накладна»"
+   ],
+   "rules": [
+    "document_type"
+   ],
+   "warnings": [],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "видаткова накладна",
+     "got": "видаткова накладна",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "вн-1184",
+     "got": "вн-1184",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-12",
+     "got": "2026-09-12",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «альтаїр нетворкс»",
+     "got": "тов «альтаїр нетворкс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "42506386",
+     "got": "42506386",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA853253650000026001050318872",
+     "got": "UA853253650000026001050318872",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "67980.00",
+     "got": "67980.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "13596.00",
+     "got": "13596.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "81576.00",
+     "got": "81576.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "роутер альтаїр ax3, wi-fi 6",
+     "got": "роутер альтаїр ax3, wi-fi 6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "12",
+     "got": "12",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "2450.00",
+     "got": "2450.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "29400.00",
+     "got": "29400.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "got": "роутер альтаїр ax3 pro, wi-fi 6e",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "6",
+     "got": "6",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "3790.00",
+     "got": "3790.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "22740.00",
+     "got": "22740.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "mesh-модуль альтаїр m2",
+     "got": "mesh-модуль альтаїр m2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "8",
+     "got": "8",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "1980.00",
+     "got": "1980.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "15840.00",
+     "got": "15840.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "own/rahunok-02-own-blur-faded.jpg",
+   "variant": "own",
+   "source": "rahunok-02",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено",
+    "попередження: valid_until: строк дії рахунку минув 2026-09-12"
+   ],
+   "rules": [],
+   "warnings": [
+    "expired"
+   ],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "58",
+     "got": "58",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-05",
+     "got": "2026-09-05",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": "2026-09-12",
+     "got": "2026-09-12",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "фоп коваленко ірина петрівна",
+     "got": "фоп коваленко ірина петрівна",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "3128704592",
+     "got": "3128704592",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA133220010000026007315204418",
+     "got": "UA133220010000026007315204418",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "12095.00",
+     "got": "12095.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "0.00",
+     "got": "0.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "12095.00",
+     "got": "12095.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "кабель usb-c — usb-c, 1 м",
+     "got": "кабель usb-c — usb-c, 1 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "5E+1",
+     "got": "5E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "89.00",
+     "got": "89.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "4450.00",
+     "got": "4450.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "кабель usb-c — usb-c, 2 м",
+     "got": "кабель usb-c — usb-c, 2 м",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "3E+1",
+     "got": "3E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "118.00",
+     "got": "118.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "3540.00",
+     "got": "3540.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "коробка картонна 30×20×10 см",
+     "got": "коробка картонна 30×20×10 см",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "2E+2",
+     "got": "2E+2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "14.60",
+     "got": "14.60",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "2920.00",
+     "got": "2920.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "пакет паперовий з логотипом",
+     "got": "пакет паперовий з логотипом",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "3E+2",
+     "got": "3E+2",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "3.95",
+     "got": "3.95",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "1185.00",
+     "got": "1185.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  },
+  {
+   "file": "own/rahunok-04-own-tilt-noise.jpg",
+   "variant": "own",
+   "source": "rahunok-04",
+   "expected_decision": "auto",
+   "expected_checks": [],
+   "decision": "auto",
+   "reasons": [
+    "усі перевірки пройдено"
+   ],
+   "rules": [],
+   "warnings": [],
+   "missed_checks": [],
+   "fields": [
+    {
+     "field": "document_type",
+     "expected": "рахунок",
+     "got": "рахунок",
+     "mark": "ok"
+    },
+    {
+     "field": "number",
+     "expected": "вд-000731",
+     "got": "вд-000731",
+     "mark": "ok"
+    },
+    {
+     "field": "date",
+     "expected": "2026-09-10",
+     "got": "2026-09-10",
+     "mark": "ok"
+    },
+    {
+     "field": "valid_until",
+     "expected": null,
+     "got": null,
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.name",
+     "expected": "тов «вега девайс»",
+     "got": "тов «вега девайс»",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.code",
+     "expected": "41088343",
+     "got": "41088343",
+     "mark": "ok"
+    },
+    {
+     "field": "supplier.iban",
+     "expected": "UA033282090000026009000451267",
+     "got": "UA033282090000026009000451267",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.name",
+     "expected": "тов «сузірʼя рітейл»",
+     "got": "тов «сузірʼя рітейл»",
+     "mark": "ok"
+    },
+    {
+     "field": "buyer.code",
+     "expected": "44172914",
+     "got": "44172914",
+     "mark": "ok"
+    },
+    {
+     "field": "total_without_vat",
+     "expected": "126050.00",
+     "got": "126050.00",
+     "mark": "ok"
+    },
+    {
+     "field": "vat",
+     "expected": "25210.00",
+     "got": "25210.00",
+     "mark": "ok"
+    },
+    {
+     "field": "total",
+     "expected": "151260.00",
+     "got": "151260.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.name",
+     "expected": "смарт-годинник вега s, 42 мм, чорний",
+     "got": "смарт-годинник вега s, 42 мм, чорний",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.quantity",
+     "expected": "15",
+     "got": "15",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.price",
+     "expected": "4125.00",
+     "got": "4125.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.0.amount",
+     "expected": "61875.00",
+     "got": "61875.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.name",
+     "expected": "смарт-годинник вега s, 46 мм, сріблястий",
+     "got": "смарт-годинник вега s, 46 мм, сріблястий",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.quantity",
+     "expected": "1E+1",
+     "got": "1E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.price",
+     "expected": "4540.00",
+     "got": "4540.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.1.amount",
+     "expected": "45400.00",
+     "got": "45400.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.name",
+     "expected": "ремінець силіконовий вега s",
+     "got": "ремінець силіконовий вега s",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.quantity",
+     "expected": "4E+1",
+     "got": "4E+1",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.price",
+     "expected": "310.00",
+     "got": "310.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.2.amount",
+     "expected": "12400.00",
+     "got": "12400.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.name",
+     "expected": "зарядний кабель магнітний вега",
+     "got": "зарядний кабель магнітний вега",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.unit",
+     "expected": "шт",
+     "got": "шт",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.quantity",
+     "expected": "25",
+     "got": "25",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.price",
+     "expected": "255.00",
+     "got": "255.00",
+     "mark": "ok"
+    },
+    {
+     "field": "items.3.amount",
+     "expected": "6375.00",
+     "got": "6375.00",
+     "mark": "ok"
+    }
+   ],
+   "silent": [],
+   "uncaught": [],
+   "image": {},
+   "elapsed": {},
+   "usage": null,
+   "raw": null
+  }
+ ]
+}
