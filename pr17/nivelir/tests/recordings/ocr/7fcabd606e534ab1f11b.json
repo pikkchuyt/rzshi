@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-03T09:45:14+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_version": "ocr-v1-8f86657c",
+  "case": null,
+  "request": {
+    "messages": 2,
+    "image": true,
+    "chars": 140981
+  },
+  "text": "Хід Pn7 - Pn8 | H(Pn7) = 98,415 | H(Pn8) = 99,027\n1) | з 1405 | п 0987\n2) | з 1622 | п 1310\n3) | з 1188 | п 0720\n4) | з 0950 | п 1540",
+  "usage": {
+    "prompt_tokens": 1342,
+    "completion_tokens": 105
+  },
+  "finish_reason": "stop"
+}

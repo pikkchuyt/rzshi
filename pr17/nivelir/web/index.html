@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Нівелір-помічник</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Нівелір-помічник</h1>
+  <p class="sub">Польовий журнал технічного нівелювання → перевірений хід</p>
+  <p class="meta" id="mode" aria-live="polite"></p>
+</header>
+
+<main>
+  <section id="login" class="card" hidden aria-labelledby="login-h">
+    <h2 id="login-h">Код доступу</h2>
+    <form id="login-form" novalidate>
+      <label for="token">Код доступу до застосунку</label>
+      <input id="token" name="token" type="password" autocomplete="current-password" required>
+      <p class="field-error" id="token-error" role="alert"></p>
+      <button type="submit">Увійти</button>
+    </form>
+  </section>
+
+  <section id="input" class="card" aria-labelledby="input-h">
+    <h2 id="input-h">Журнал</h2>
+    <div id="empty" class="empty">
+      <p>Вставте текст журналу у вільній формі або додайте фото сторінки. Застосунок складе таблицю станцій,
+        порахує перевищення, нев'язку й допуск, розподілить поправки й обчислить відмітки.
+        <strong>Числа рахує програма, модель лише читає журнал.</strong></p>
+      <details>
+        <summary>Приклад запису</summary>
+        <pre id="example">Хід Рп12 – Рп15. Рп12 Н=152,340
+ст.1 Рп12-ПК1 з 1532 п 0841 відст 62 м
+ст.2 ПК1-ПК2 з 1910 п 1205 70м
+ст.3 ПК2–ПК3 з 0874 п 1603 55
+ст.4 ПК3–Рп15 з 2140 п 1235 68
+Рп15 Н=153,905</pre>
+        <button type="button" id="use-example" class="link">Вставити приклад</button>
+      </details>
+      <p class="hint" id="limits"></p>
+    </div>
+    <form id="run-form" novalidate>
+      <div class="tabs" role="tablist" aria-label="Спосіб введення">
+        <button type="button" role="tab" id="tab-text" aria-selected="true" aria-controls="pane-text">Текст</button>
+        <button type="button" role="tab" id="tab-image" aria-selected="false" aria-controls="pane-image">Фото сторінки</button>
+      </div>
+      <div id="pane-text" role="tabpanel" aria-labelledby="tab-text">
+        <label for="text">Текст журналу</label>
+        <textarea id="text" name="text" rows="10" aria-describedby="text-count text-error"></textarea>
+        <p class="hint" id="text-count"></p>
+        <p class="field-error" id="text-error" role="alert"></p>
+      </div>
+      <div id="pane-image" role="tabpanel" aria-labelledby="tab-image" hidden>
+        <label for="image">Фото сторінки (JPEG або PNG)</label>
+        <input id="image" name="image" type="file" accept="image/jpeg,image/png" aria-describedby="image-error">
+        <p class="field-error" id="image-error" role="alert"></p>
+      </div>
+      <fieldset>
+        <legend>Параметри ходу</legend>
+        <label for="level_class">Клас нівелювання</label>
+        <select id="level_class" name="level_class">
+          <option value="technical">технічне (50√L або 10√n мм)</option>
+          <option value="IV">IV клас (20√L мм)</option>
+        </select>
+        <label for="start_height">Відмітка початкового репера, м (якщо немає в журналі)</label>
+        <input id="start_height" name="start_height" inputmode="decimal" aria-describedby="start_height-error">
+        <p class="field-error" id="start_height-error" role="alert"></p>
+        <label for="end_height">Відмітка кінцевого репера, м (якщо немає в журналі)</label>
+        <input id="end_height" name="end_height" inputmode="decimal" aria-describedby="end_height-error">
+        <p class="field-error" id="end_height-error" role="alert"></p>
+      </fieldset>
+      <div class="actions">
+        <button type="submit" id="submit">Обробити журнал</button>
+      </div>
+    </form>
+  </section>
+
+  <section id="progress" class="card" hidden aria-labelledby="progress-h">
+    <h2 id="progress-h">Обробка</h2>
+    <ol class="stages" id="stages">
+      <li data-stage="ocr">Читаю фото</li>
+      <li data-stage="parse">Розбираю журнал</li>
+      <li data-stage="compute">Перевіряю й рахую</li>
+    </ol>
+    <p id="progress-detail" aria-live="polite"></p>
+    <button type="button" id="cancel" class="secondary">Скасувати</button>
+  </section>
+
+  <section id="error" class="card error-card" hidden role="alert" aria-labelledby="error-h">
+    <h2 id="error-h">Не вдалося</h2>
+    <p id="error-message"></p>
+    <p id="error-next"></p>
+    <p class="meta">Ідентифікатор запиту: <code id="error-rid">—</code></p>
+    <button type="button" id="retry" hidden>Повторити</button>
+  </section>
+
+  <section id="result" class="card" hidden aria-labelledby="result-h">
+    <h2 id="result-h" tabindex="-1">Результат</h2>
+    <p id="verdict" class="verdict" aria-live="polite"></p>
+    <ul id="missing" class="missing"></ul>
+    <ul id="warnings" class="warnings"></ul>
+    <dl class="summary" id="summary"></dl>
+    <div class="table-wrap">
+      <table id="stations">
+        <caption>Станції ходу (відліки можна виправити — сервер перерахує)</caption>
+        <thead><tr>
+          <th scope="col">Ст.</th><th scope="col">Задня т.</th><th scope="col">Передня т.</th>
+          <th scope="col">Задній, мм</th><th scope="col">Передній, мм</th><th scope="col">Довжина, м</th>
+          <th scope="col">h, мм</th><th scope="col">v, мм</th><th scope="col">h випр.</th><th scope="col">Відмітка, м</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="field-error" id="edit-error" role="alert"></p>
+    <details id="source-wrap">
+      <summary>Текст, з якого розібрано хід</summary>
+      <pre id="source"></pre>
+    </details>
+    <p class="meta" id="provenance"></p>
+    <div class="actions">
+      <button type="button" id="save-edit" class="secondary" disabled>Перерахувати з правками</button>
+      <button type="button" id="confirm">Прийняти хід</button>
+      <a id="export" class="button secondary" hidden>Вивантажити CSV</a>
+      <button type="button" id="rerun" class="secondary">Розібрати заново</button>
+      <button type="button" id="new" class="secondary">Новий журнал</button>
+    </div>
+  </section>
+
+  <section id="history" class="card" aria-labelledby="history-h">
+    <h2 id="history-h">Мої ходи</h2>
+    <ul id="history-list"></ul>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

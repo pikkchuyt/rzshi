@@ -1,0 +1,5 @@
+# Для розробки й тестів (поверх requirements.txt)
+pytest
+httpx
+pillow
+pip-audit

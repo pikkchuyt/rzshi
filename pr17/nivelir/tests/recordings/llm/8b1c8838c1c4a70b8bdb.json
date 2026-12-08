@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-03T09:42:49+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_version": "parse-v1-5d6cf106",
+  "case": null,
+  "request": {
+    "messages": 2,
+    "image": false,
+    "chars": 1943
+  },
+  "text": "{\n  \"start\": {\n    \"name\": null,\n    \"height_m\": null\n  },\n  \"end\": {\n    \"name\": null,\n    \"height_m\": null\n  },\n  \"closed_loop\": false,\n  \"stations\": [\n    {\n      \"n\": 1,\n      \"back_point\": null,\n      \"fore_point\": null,\n      \"back_mm\": 1532,\n      \"fore_mm\": 841,\n      \"distance_m\": null\n    },\n    {\n      \"n\": 2,\n      \"back_point\": null,\n      \"fore_point\": null,\n      \"back_mm\": 1910,\n      \"fore_mm\": 1205,\n      \"distance_m\": null\n    }\n  ],\n  \"missing\": [\n    \"start_height\",\n    \"end_height\",\n    \"distances\",\n    \"end_point\"\n  ],\n  \"unclear_stations\": []\n}",
+  "usage": {
+    "prompt_tokens": 694,
+    "completion_tokens": 244
+  },
+  "finish_reason": "stop"
+}
