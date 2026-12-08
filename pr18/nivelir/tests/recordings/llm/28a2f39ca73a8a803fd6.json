@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-03T09:39:03+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_version": "parse-v1-5d6cf106",
+  "case": null,
+  "request": {
+    "messages": 2,
+    "image": false,
+    "chars": 2164
+  },
+  "text": "{\n  \"start\": {\n    \"name\": \"Рп12\",\n    \"height_m\": 152.34\n  },\n  \"end\": {\n    \"name\": \"Рп15\",\n    \"height_m\": 153.905\n  },\n  \"closed_loop\": false,\n  \"stations\": [\n    {\n      \"n\": 1,\n      \"back_point\": \"Рп12\",\n      \"fore_point\": \"ПК1\",\n      \"back_mm\": 1532,\n      \"fore_mm\": 841,\n      \"distance_m\": 62\n    },\n    {\n      \"n\": 2,\n      \"back_point\": \"ПК1\",\n      \"fore_point\": \"ПК2\",\n      \"back_mm\": 1910,\n      \"fore_mm\": 1205,\n      \"distance_m\": 70\n    },\n    {\n      \"n\": 3,\n      \"back_point\": \"ПК2\",\n      \"fore_point\": \"ПК3\",\n      \"back_mm\": 874,\n      \"fore_mm\": 1603,\n      \"distance_m\": 55\n    },\n    {\n      \"n\": 4,\n      \"back_point\": \"ПК3\",\n      \"fore_point\": \"Рп15\",\n      \"back_mm\": 2140,\n      \"fore_mm\": 1235,\n      \"distance_m\": 68\n    }\n  ],\n  \"missing\": [],\n  \"unclear_stations\": []\n}",
+  "usage": {
+    "prompt_tokens": 837,
+    "completion_tokens": 395
+  },
+  "finish_reason": "stop"
+}

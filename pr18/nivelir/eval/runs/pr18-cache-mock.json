@@ -1,0 +1,22 @@
+[
+ {
+  "cache": false,
+  "requests": 12,
+  "model_calls": 12,
+  "cost_usd": 0.007788,
+  "total_s": 0.04,
+  "mean_s": 0.003,
+  "provider": "mock",
+  "model": "mock-1"
+ },
+ {
+  "cache": true,
+  "requests": 12,
+  "model_calls": 4,
+  "cost_usd": 0.002564,
+  "total_s": 0.03,
+  "mean_s": 0.003,
+  "provider": "mock",
+  "model": "mock-1"
+ }
+]

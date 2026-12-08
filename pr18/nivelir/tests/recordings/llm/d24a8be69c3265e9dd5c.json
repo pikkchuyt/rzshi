@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-03T09:39:42+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "prompt_version": "parse-v1-5d6cf106",
+  "case": null,
+  "request": {
+    "messages": 2,
+    "image": false,
+    "chars": 2134
+  },
+  "text": "{\n  \"start\": {\n    \"name\": \"Рп20\",\n    \"height_m\": 87.215\n  },\n  \"end\": {\n    \"name\": \"Рп21\",\n    \"height_m\": 88.034\n  },\n  \"closed_loop\": false,\n  \"stations\": [\n    {\n      \"n\": 1,\n      \"back_point\": null,\n      \"fore_point\": null,\n      \"back_mm\": 1288,\n      \"fore_mm\": 947,\n      \"distance_m\": null\n    },\n    {\n      \"n\": 2,\n      \"back_point\": null,\n      \"fore_point\": null,\n      \"back_mm\": 1576,\n      \"fore_mm\": 1102,\n      \"distance_m\": null\n    },\n    {\n      \"n\": 3,\n      \"back_point\": null,\n      \"fore_point\": null,\n      \"back_mm\": 815,\n      \"fore_mm\": 811,\n      \"distance_m\": null\n    }\n  ],\n  \"missing\": [\n    \"distances\"\n  ],\n  \"unclear_stations\": []\n}",
+  "usage": {
+    "prompt_tokens": 779,
+    "completion_tokens": 307
+  },
+  "finish_reason": "stop"
+}
